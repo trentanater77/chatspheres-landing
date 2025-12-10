@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ChatSpheres - Meaningful Video Conversations on Topics You Care About</title>
-  <meta name="description" content="ChatSpheres connects you with real people for meaningful 1-on-1 video conversations on topics you care about. No swiping, no algorithms - just real connection.">
-  <meta name="keywords" content="video chat, meaningful conversations, topic-based matching, video calls, connect with people, discussion platform">
+  <title>ChatSpheres - Talk with Purpose. Connect with Heart.</title>
+  <meta name="description" content="ChatSpheres connects you with real people for meaningful 1-on-1 video conversations on topics you care about. Browse spheres, join rooms, and have real conversations.">
+  <meta name="keywords" content="video chat, meaningful conversations, topic-based matching, video calls, connect with people, discussion platform, spheres">
   
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-8986841930339200">
   
   <!-- Open Graph -->
-  <meta property="og:title" content="ChatSpheres - Meaningful Video Conversations">
+  <meta property="og:title" content="ChatSpheres - Talk with Purpose. Connect with Heart.">
   <meta property="og:description" content="Connect with real people for meaningful 1-on-1 video conversations on topics you care about.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chatspheres.com">
@@ -31,7 +31,7 @@
       --rose: #FFB6B9;
       --gold: #FFD166;
       --charcoal: #22223B;
-      --bg-main: #FFFBF7;
+      --bg-main: #FFE7DD;
     }
     
     * {
@@ -113,7 +113,7 @@
       text-decoration: none;
     }
     
-    .btn {
+    .cta-btn {
       display: inline-block;
       padding: 12px 28px;
       border-radius: 999px;
@@ -123,16 +123,13 @@
       cursor: pointer;
       border: none;
       font-size: 1rem;
-    }
-    
-    .btn-primary {
       background: var(--gold);
       color: var(--charcoal);
     }
     
-    .btn-primary:hover {
+    .cta-btn:hover {
       background: var(--main-red);
-      color: white;
+      color: var(--light-rose);
       transform: translateY(-2px);
       text-decoration: none;
     }
@@ -159,6 +156,7 @@
       font-weight: 800;
       margin-bottom: 20px;
       color: var(--charcoal);
+      letter-spacing: -0.5px;
     }
     
     .hero p {
@@ -166,6 +164,13 @@
       max-width: 600px;
       margin: 0 auto 32px;
       opacity: 0.9;
+    }
+    
+    .tagline {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--main-red);
+      margin-bottom: 24px;
     }
     
     .hero-buttons {
@@ -185,6 +190,7 @@
       font-size: 2.25rem;
       font-weight: 800;
       margin-bottom: 48px;
+      letter-spacing: -0.5px;
     }
     
     .features-grid {
@@ -203,7 +209,7 @@
     
     .feature-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+      box-shadow: 0 12px 24px rgba(34, 34, 59, 0.15);
     }
     
     .feature-icon {
@@ -269,9 +275,40 @@
       opacity: 0.8;
     }
     
+    /* Spheres Section */
+    .spheres {
+      padding: 80px 0;
+    }
+    
+    .spheres-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    
+    .sphere-tag {
+      display: inline-flex;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 700;
+      background: var(--gold);
+      color: var(--charcoal);
+      transition: background 0.2s, color 0.2s;
+      text-align: center;
+      justify-content: center;
+    }
+    
+    .sphere-tag:hover {
+      background: var(--main-red);
+      color: var(--light-rose);
+      text-decoration: none;
+    }
+    
     /* Use Cases */
     .use-cases {
       padding: 80px 0;
+      background: var(--light-rose);
     }
     
     .use-cases-grid {
@@ -300,40 +337,10 @@
       font-size: 0.95rem;
     }
     
-    /* Testimonials */
-    .testimonials {
-      background: var(--light-rose);
-      padding: 80px 0;
-    }
-    
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 32px;
-    }
-    
-    .testimonial {
-      background: white;
-      border-radius: 20px;
-      padding: 28px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    }
-    
-    .testimonial-text {
-      font-style: italic;
-      margin-bottom: 16px;
-      line-height: 1.7;
-    }
-    
-    .testimonial-author {
-      font-weight: 700;
-      color: var(--main-red);
-    }
-    
     /* CTA Section */
     .cta {
       background: linear-gradient(135deg, var(--main-red) 0%, var(--rose) 100%);
-      color: white;
+      color: var(--charcoal);
       padding: 80px 0;
       text-align: center;
     }
@@ -341,6 +348,7 @@
     .cta h2 {
       font-size: 2.25rem;
       margin-bottom: 16px;
+      color: var(--charcoal);
     }
     
     .cta p {
@@ -349,14 +357,14 @@
       opacity: 0.95;
     }
     
-    .cta .btn-primary {
-      background: white;
-      color: var(--main-red);
+    .cta .cta-btn {
+      background: var(--charcoal);
+      color: var(--light-rose);
     }
     
-    .cta .btn-primary:hover {
-      background: var(--charcoal);
-      color: white;
+    .cta .cta-btn:hover {
+      background: var(--gold);
+      color: var(--charcoal);
     }
     
     /* Footer */
@@ -402,7 +410,7 @@
     .footer-bottom {
       text-align: center;
       padding-top: 24px;
-      border-top: 1px solid rgba(255,255,255,0.1);
+      border-top: 1px solid rgba(252, 226, 229, 0.1);
       opacity: 0.7;
       font-size: 0.9rem;
     }
@@ -451,7 +459,7 @@
         gap: 16px;
       }
       
-      .features, .how-it-works, .use-cases, .testimonials, .cta {
+      .features, .how-it-works, .use-cases, .spheres, .cta {
         padding: 60px 0;
       }
       
@@ -482,7 +490,7 @@
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="contact.html">Contact</a>
-        <a href="https://sphere.chatspheres.com" class="btn btn-primary">Launch App →</a>
+        <a href="https://sphere.chatspheres.com" class="cta-btn">Launch App →</a>
       </nav>
     </div>
   </header>
@@ -490,11 +498,12 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="container">
-      <h1>Meaningful Video Conversations on Topics You Care About</h1>
-      <p>ChatSpheres connects you with real people who want to discuss the same things you do. No swiping, no algorithms optimizing for engagement—just two people, one topic, and a real conversation.</p>
+      <h1>Talk with Purpose. Connect with Heart.</h1>
+      <p class="tagline">Two seats. One topic. Infinite insight.</p>
+      <p>ChatSpheres connects you with real people who want to discuss the same things you do. Browse topic-driven spheres, join video rooms, and have meaningful 1-on-1 conversations.</p>
       <div class="hero-buttons">
-        <a href="https://sphere.chatspheres.com/matchmaking.html" class="btn btn-primary">🎯 Find Your First Match</a>
-        <a href="https://sphere.chatspheres.com/explore.html" class="btn btn-secondary">Explore Topics</a>
+        <a href="https://sphere.chatspheres.com/matchmaking.html" class="cta-btn">🎯 Find Your Match</a>
+        <a href="https://sphere.chatspheres.com/explore.html" class="cta-btn btn-secondary">Explore Spheres</a>
       </div>
     </div>
   </section>
@@ -506,33 +515,33 @@
       <div class="features-grid">
         <div class="feature-card">
           <div class="feature-icon">🎯</div>
-          <h3>Topic-First Matching</h3>
-          <p>Tell us what you want to talk about—technology, philosophy, career advice, hobbies, or anything else. We find someone interested in the same thing. No random connections, just intentional conversations.</p>
+          <h3>Topic-Driven Spheres</h3>
+          <p>Browse spheres like faith, financial-wisdom, mental-health, and more. Each sphere exposes curated prompts and related rooms for focused conversations.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">💡</div>
-          <h3>Conversation Sparks</h3>
-          <p>AI-generated prompts keep the conversation flowing naturally. Great for introverts or when you need inspiration to dive deeper into a topic. Never run out of things to say.</p>
+          <div class="feature-icon">🎥</div>
+          <h3>Real-Time Video Rooms</h3>
+          <p>Join LiveKit-powered video rooms for 1-on-1 conversations. No random connections—just intentional discussions on topics that matter to you.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">👀</div>
-          <h3>Watch Before You Talk</h3>
-          <p>Join as a spectator first. See how conversations flow, learn from others, and jump in when you're ready. Perfect for building confidence before your first video chat.</p>
+          <h3>Spectate & Learn</h3>
+          <p>Join as a spectator first. Watch conversations flow, learn from others, and jump in when you're ready. Perfect for building confidence.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Conversation Prompts</h3>
+          <p>Each sphere provides curated prompts to spark meaningful discussion. Never run out of things to say—let the prompts guide deeper conversations.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">💎</div>
           <h3>Creators Can Earn</h3>
-          <p>Host rooms, receive tips, charge for access to your expertise. Whether you're a coach, mentor, or expert in your field—your knowledge deserves compensation.</p>
+          <p>Host rooms, receive tips, charge for access to your expertise. Whether you're a coach, mentor, or expert—your knowledge deserves compensation.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🛡️</div>
           <h3>Community-First Safety</h3>
-          <p>Rating systems, reporting tools, and active moderation keep conversations respectful and positive. We take safety seriously so you can focus on connecting.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📹</div>
-          <h3>Record & Share</h3>
-          <p>Save your best conversations. Create content, build a portfolio of discussions, or simply revisit meaningful moments. Your conversations, your content.</p>
+          <p>Rating systems, reporting tools, and active moderation keep conversations respectful and positive. We take safety seriously.</p>
         </div>
       </div>
     </div>
@@ -545,19 +554,36 @@
       <div class="steps">
         <div class="step">
           <div class="step-number">1</div>
-          <h3>Choose Your Topic</h3>
-          <p>Select from hundreds of topics or create your own. From "startup advice" to "philosophy of consciousness"—if you want to talk about it, someone else does too.</p>
+          <h3>Explore Spheres</h3>
+          <p>Browse topic-driven spheres. From faith to financial wisdom, mental health to hobbies—find the conversations that matter to you.</p>
         </div>
         <div class="step">
           <div class="step-number">2</div>
-          <h3>Get Matched</h3>
-          <p>Our system finds someone who wants to discuss the same topic. You'll be connected in seconds, not hours. Real people, real interest, real conversation.</p>
+          <h3>Join a Room</h3>
+          <p>Open a sphere page and join an existing room, or create your own. Each room is a focused video conversation on a specific topic.</p>
         </div>
         <div class="step">
           <div class="step-number">3</div>
           <h3>Start Talking</h3>
-          <p>Jump into a video call with conversation prompts ready to go. No awkward silences—just meaningful discussion on topics that matter to both of you.</p>
+          <p>Connect via video with conversation prompts ready to go. Spectate first if you prefer, or dive right into meaningful discussion.</p>
         </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Spheres Section -->
+  <section class="spheres">
+    <div class="container">
+      <h2 class="section-title">Popular Spheres</h2>
+      <div class="spheres-grid">
+        <a href="https://sphere.chatspheres.com/forum?slug=faith" class="sphere-tag">🙏 Faith</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=financial-wisdom" class="sphere-tag">💰 Financial Wisdom</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=mental-health" class="sphere-tag">🧠 Mental Health</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=career" class="sphere-tag">💼 Career</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=relationships" class="sphere-tag">❤️ Relationships</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=technology" class="sphere-tag">💻 Technology</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=philosophy" class="sphere-tag">🤔 Philosophy</a>
+        <a href="https://sphere.chatspheres.com/forum?slug=creativity" class="sphere-tag">🎨 Creativity</a>
       </div>
     </div>
   </section>
@@ -568,8 +594,8 @@
       <h2 class="section-title">Perfect For</h2>
       <div class="use-cases-grid">
         <div class="use-case">
-          <h3>🧠 Intellectual Discussions</h3>
-          <p>Dive deep into philosophy, science, technology, or any topic that fascinates you. Find people who love to think and discuss as much as you do.</p>
+          <h3>🧠 Deep Discussions</h3>
+          <p>Dive into philosophy, faith, technology, or any topic that fascinates you. Find people who love to think and discuss as much as you do.</p>
         </div>
         <div class="use-case">
           <h3>💼 Career Networking</h3>
@@ -588,29 +614,8 @@
           <p>Whether it's gaming, cooking, photography, or any other passion—find your people and talk about what you love with others who share your enthusiasm.</p>
         </div>
         <div class="use-case">
-          <h3>💬 Just Good Conversation</h3>
+          <h3>💬 Meaningful Connection</h3>
           <p>Sometimes you just want to talk to someone new. No agenda, no pressure—just the simple pleasure of a good conversation with an interesting person.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-  <!-- Testimonials -->
-  <section class="testimonials">
-    <div class="container">
-      <h2 class="section-title">What People Are Saying</h2>
-      <div class="testimonials-grid">
-        <div class="testimonial">
-          <p class="testimonial-text">"Finally, a platform that understands what I'm looking for. I've had more meaningful conversations in a week on ChatSpheres than I've had in months on social media."</p>
-          <p class="testimonial-author">— Sarah K., Software Engineer</p>
-        </div>
-        <div class="testimonial">
-          <p class="testimonial-text">"As an introvert, the spectator mode was a game-changer. I could watch and learn before jumping in. Now I host my own rooms about philosophy!"</p>
-          <p class="testimonial-author">— Marcus T., Philosophy Enthusiast</p>
-        </div>
-        <div class="testimonial">
-          <p class="testimonial-text">"I use ChatSpheres to connect with other entrepreneurs. The topic-based matching means every conversation is relevant and valuable. It's networking done right."</p>
-          <p class="testimonial-author">— Jennifer L., Startup Founder</p>
         </div>
       </div>
     </div>
@@ -620,8 +625,8 @@
   <section class="cta">
     <div class="container">
       <h2>Ready to Have Better Conversations?</h2>
-      <p>Join thousands of people who are already connecting on topics they care about.</p>
-      <a href="https://sphere.chatspheres.com/signup.html" class="btn btn-primary">Get Started Free →</a>
+      <p>Join our community and find someone to talk to about what's on your mind.</p>
+      <a href="https://sphere.chatspheres.com/signup.html" class="cta-btn">Get Started Free →</a>
     </div>
   </section>
   
@@ -631,12 +636,12 @@
       <div class="footer-grid">
         <div class="footer-section">
           <h4>ChatSpheres</h4>
-          <p style="opacity: 0.8; font-size: 0.9rem;">Meaningful video conversations on topics you care about. Connect with real people, discuss what matters.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem;">Talk with purpose. Connect with heart. Topic-driven spheres for meaningful video conversations.</p>
         </div>
         <div class="footer-section">
           <h4>Platform</h4>
           <ul>
-            <li><a href="https://sphere.chatspheres.com/explore.html">Explore Topics</a></li>
+            <li><a href="https://sphere.chatspheres.com/explore.html">Explore Spheres</a></li>
             <li><a href="https://sphere.chatspheres.com/matchmaking.html">Find a Match</a></li>
             <li><a href="https://sphere.chatspheres.com/live.html">Live Rooms</a></li>
             <li><a href="https://sphere.chatspheres.com/pricing.html">Pricing</a></li>
