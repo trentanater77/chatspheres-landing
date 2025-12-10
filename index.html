@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatSpheres - Meaningful Video Conversations on Topics You Care About</title>
+  <meta name="description" content="ChatSpheres connects you with real people for meaningful 1-on-1 video conversations on topics you care about. No swiping, no algorithms - just real connection.">
+  <meta name="keywords" content="video chat, meaningful conversations, topic-based matching, video calls, connect with people, discussion platform">
+  
+  <!-- Google AdSense -->
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="ChatSpheres - Meaningful Video Conversations">
+  <meta property="og:description" content="Connect with real people for meaningful 1-on-1 video conversations on topics you care about.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFFBF7;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+    }
+    
+    a {
+      color: var(--main-red);
+      text-decoration: none;
+    }
+    
+    a:hover {
+      text-decoration: underline;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* Header */
+    .header {
+      background: var(--charcoal);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover {
+      text-decoration: none;
+    }
+    
+    .logo svg {
+      width: 40px;
+      height: 40px;
+    }
+    
+    .nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    
+    .nav a {
+      color: var(--light-rose);
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    
+    .nav a:hover {
+      color: var(--gold);
+      text-decoration: none;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+      border: none;
+      font-size: 1rem;
+    }
+    
+    .btn-primary {
+      background: var(--gold);
+      color: var(--charcoal);
+    }
+    
+    .btn-primary:hover {
+      background: var(--main-red);
+      color: white;
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+    
+    .btn-secondary {
+      background: var(--light-rose);
+      color: var(--charcoal);
+    }
+    
+    .btn-secondary:hover {
+      background: var(--rose);
+      text-decoration: none;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--light-rose) 0%, var(--rose) 100%);
+      padding: 80px 0;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: var(--charcoal);
+    }
+    
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 600px;
+      margin: 0 auto 32px;
+      opacity: 0.9;
+    }
+    
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    /* Features Section */
+    .features {
+      padding: 80px 0;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.25rem;
+      font-weight: 800;
+      margin-bottom: 48px;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+    
+    .feature-card {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 32px;
+      border: 3px solid var(--rose);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+    
+    .feature-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    
+    .feature-card p {
+      opacity: 0.8;
+      line-height: 1.7;
+    }
+    
+    /* How It Works */
+    .how-it-works {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 80px 0;
+    }
+    
+    .how-it-works .section-title {
+      color: var(--light-rose);
+    }
+    
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    .step {
+      text-align: center;
+    }
+    
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: var(--gold);
+      color: var(--charcoal);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin: 0 auto 20px;
+    }
+    
+    .step h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--gold);
+    }
+    
+    .step p {
+      opacity: 0.8;
+    }
+    
+    /* Use Cases */
+    .use-cases {
+      padding: 80px 0;
+    }
+    
+    .use-cases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    
+    .use-case {
+      background: var(--bg-main);
+      border: 2px solid var(--rose);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    
+    .use-case h3 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+    
+    .use-case p {
+      opacity: 0.8;
+      font-size: 0.95rem;
+    }
+    
+    /* Testimonials */
+    .testimonials {
+      background: var(--light-rose);
+      padding: 80px 0;
+    }
+    
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    
+    .testimonial {
+      background: white;
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 16px;
+      line-height: 1.7;
+    }
+    
+    .testimonial-author {
+      font-weight: 700;
+      color: var(--main-red);
+    }
+    
+    /* CTA Section */
+    .cta {
+      background: linear-gradient(135deg, var(--main-red) 0%, var(--rose) 100%);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    
+    .cta h2 {
+      font-size: 2.25rem;
+      margin-bottom: 16px;
+    }
+    
+    .cta p {
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+      opacity: 0.95;
+    }
+    
+    .cta .btn-primary {
+      background: white;
+      color: var(--main-red);
+    }
+    
+    .cta .btn-primary:hover {
+      background: var(--charcoal);
+      color: white;
+    }
+    
+    /* Footer */
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 48px 0 24px;
+    }
+    
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    
+    .footer-section h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--gold);
+    }
+    
+    .footer-section ul {
+      list-style: none;
+    }
+    
+    .footer-section li {
+      margin-bottom: 10px;
+    }
+    
+    .footer-section a {
+      color: var(--light-rose);
+      opacity: 0.8;
+      transition: opacity 0.2s;
+    }
+    
+    .footer-section a:hover {
+      opacity: 1;
+      color: var(--gold);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+    
+    /* Mobile Menu */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--light-rose);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      
+      .hero {
+        padding: 60px 0;
+      }
+      
+      .section-title {
+        font-size: 1.75rem;
+      }
+      
+      .nav {
+        display: none;
+      }
+      
+      .mobile-menu-btn {
+        display: block;
+      }
+      
+      .nav.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--charcoal);
+        padding: 20px;
+        gap: 16px;
+      }
+      
+      .features, .how-it-works, .use-cases, .testimonials, .cta {
+        padding: 60px 0;
+      }
+      
+      .cta h2 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      
+      <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+      
+      <nav class="nav" id="nav">
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://sphere.chatspheres.com" class="btn btn-primary">Launch App →</a>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Meaningful Video Conversations on Topics You Care About</h1>
+      <p>ChatSpheres connects you with real people who want to discuss the same things you do. No swiping, no algorithms optimizing for engagement—just two people, one topic, and a real conversation.</p>
+      <div class="hero-buttons">
+        <a href="https://sphere.chatspheres.com/matchmaking.html" class="btn btn-primary">🎯 Find Your First Match</a>
+        <a href="https://sphere.chatspheres.com/explore.html" class="btn btn-secondary">Explore Topics</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Why ChatSpheres?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Topic-First Matching</h3>
+          <p>Tell us what you want to talk about—technology, philosophy, career advice, hobbies, or anything else. We find someone interested in the same thing. No random connections, just intentional conversations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Conversation Sparks</h3>
+          <p>AI-generated prompts keep the conversation flowing naturally. Great for introverts or when you need inspiration to dive deeper into a topic. Never run out of things to say.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👀</div>
+          <h3>Watch Before You Talk</h3>
+          <p>Join as a spectator first. See how conversations flow, learn from others, and jump in when you're ready. Perfect for building confidence before your first video chat.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💎</div>
+          <h3>Creators Can Earn</h3>
+          <p>Host rooms, receive tips, charge for access to your expertise. Whether you're a coach, mentor, or expert in your field—your knowledge deserves compensation.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Community-First Safety</h3>
+          <p>Rating systems, reporting tools, and active moderation keep conversations respectful and positive. We take safety seriously so you can focus on connecting.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📹</div>
+          <h3>Record & Share</h3>
+          <p>Save your best conversations. Create content, build a portfolio of discussions, or simply revisit meaningful moments. Your conversations, your content.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Choose Your Topic</h3>
+          <p>Select from hundreds of topics or create your own. From "startup advice" to "philosophy of consciousness"—if you want to talk about it, someone else does too.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Get Matched</h3>
+          <p>Our system finds someone who wants to discuss the same topic. You'll be connected in seconds, not hours. Real people, real interest, real conversation.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Start Talking</h3>
+          <p>Jump into a video call with conversation prompts ready to go. No awkward silences—just meaningful discussion on topics that matter to both of you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Use Cases -->
+  <section class="use-cases">
+    <div class="container">
+      <h2 class="section-title">Perfect For</h2>
+      <div class="use-cases-grid">
+        <div class="use-case">
+          <h3>🧠 Intellectual Discussions</h3>
+          <p>Dive deep into philosophy, science, technology, or any topic that fascinates you. Find people who love to think and discuss as much as you do.</p>
+        </div>
+        <div class="use-case">
+          <h3>💼 Career Networking</h3>
+          <p>Connect with professionals in your industry. Get advice, share experiences, and build meaningful professional relationships through real conversations.</p>
+        </div>
+        <div class="use-case">
+          <h3>🎓 Learning & Mentorship</h3>
+          <p>Find mentors or become one. Share your expertise, learn from others, and grow together through one-on-one video discussions.</p>
+        </div>
+        <div class="use-case">
+          <h3>🌍 Cultural Exchange</h3>
+          <p>Meet people from around the world. Practice languages, learn about different cultures, and broaden your perspective through genuine human connection.</p>
+        </div>
+        <div class="use-case">
+          <h3>🎮 Hobby Communities</h3>
+          <p>Whether it's gaming, cooking, photography, or any other passion—find your people and talk about what you love with others who share your enthusiasm.</p>
+        </div>
+        <div class="use-case">
+          <h3>💬 Just Good Conversation</h3>
+          <p>Sometimes you just want to talk to someone new. No agenda, no pressure—just the simple pleasure of a good conversation with an interesting person.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title">What People Are Saying</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <p class="testimonial-text">"Finally, a platform that understands what I'm looking for. I've had more meaningful conversations in a week on ChatSpheres than I've had in months on social media."</p>
+          <p class="testimonial-author">— Sarah K., Software Engineer</p>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial-text">"As an introvert, the spectator mode was a game-changer. I could watch and learn before jumping in. Now I host my own rooms about philosophy!"</p>
+          <p class="testimonial-author">— Marcus T., Philosophy Enthusiast</p>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial-text">"I use ChatSpheres to connect with other entrepreneurs. The topic-based matching means every conversation is relevant and valuable. It's networking done right."</p>
+          <p class="testimonial-author">— Jennifer L., Startup Founder</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Have Better Conversations?</h2>
+      <p>Join thousands of people who are already connecting on topics they care about.</p>
+      <a href="https://sphere.chatspheres.com/signup.html" class="btn btn-primary">Get Started Free →</a>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>ChatSpheres</h4>
+          <p style="opacity: 0.8; font-size: 0.9rem;">Meaningful video conversations on topics you care about. Connect with real people, discuss what matters.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="https://sphere.chatspheres.com/explore.html">Explore Topics</a></li>
+            <li><a href="https://sphere.chatspheres.com/matchmaking.html">Find a Match</a></li>
+            <li><a href="https://sphere.chatspheres.com/live.html">Live Rooms</a></li>
+            <li><a href="https://sphere.chatspheres.com/pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://sphere.chatspheres.com/creators.html">For Creators</a></li>
+            <li><a href="https://sphere.chatspheres.com/affiliate.html">Affiliate Program</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="https://sphere.chatspheres.com/community-guidelines.html">Community Guidelines</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 ChatSpheres. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
