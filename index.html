@@ -173,6 +173,24 @@
       text-decoration: none;
     }
     
+    /* Nav CTA Button - compact style for header */
+    .nav .cta-btn {
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      min-height: auto;
+      min-width: auto;
+      background: linear-gradient(135deg, var(--main-red) 0%, #ff6b6b 100%);
+      color: white;
+      box-shadow: 0 2px 8px rgba(230, 57, 70, 0.3);
+    }
+    
+    .nav .cta-btn:hover {
+      background: linear-gradient(135deg, var(--gold) 0%, #ffdd85 100%);
+      color: var(--charcoal);
+      box-shadow: 0 4px 12px rgba(255, 209, 102, 0.4);
+      transform: translateY(-2px);
+    }
+    
     .cta-btn {
       display: inline-block;
       padding: 14px 28px;
@@ -266,6 +284,22 @@
     
     .mobile-nav a:hover {
       color: var(--gold);
+    }
+    
+    .mobile-nav .cta-btn {
+      background: linear-gradient(135deg, var(--main-red) 0%, #ff6b6b 100%);
+      color: white;
+      border-radius: 999px;
+      padding: 18px 40px;
+      font-size: 1.25rem;
+      box-shadow: 0 4px 16px rgba(230, 57, 70, 0.4);
+      margin-top: 16px;
+    }
+    
+    .mobile-nav .cta-btn:hover {
+      background: linear-gradient(135deg, var(--gold) 0%, #ffdd85 100%);
+      color: var(--charcoal);
+      transform: scale(1.05);
     }
     
     .mobile-nav-close {
