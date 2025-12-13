@@ -6,8 +6,42 @@
   <title>Terms of Service - ChatSpheres</title>
   <meta name="description" content="ChatSpheres Terms of Service - Read our terms and conditions for using the platform.">
   
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://chatspheres.com/terms.html">
+  
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Terms of Service - ChatSpheres">
+  <meta property="og:description" content="Read our terms and conditions for using the ChatSpheres platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/terms.html">
+  <meta property="og:image" content="https://chatspheres.com/og-image.png">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Terms of Service - ChatSpheres">
+  <meta name="twitter:description" content="Read our terms and conditions for using the ChatSpheres platform.">
+  <meta name="twitter:image" content="https://chatspheres.com/og-image.png">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "description": "ChatSpheres Terms of Service - Read our terms and conditions for using the platform.",
+    "url": "https://chatspheres.com/terms.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "ChatSpheres",
+      "url": "https://chatspheres.com"
+    }
+  }
+  </script>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,15 +63,19 @@
     
     * { margin: 0; padding: 0; box-sizing: border-box; }
     
+    html { scroll-behavior: smooth; }
+    
     body {
       font-family: 'Nunito', sans-serif;
       background: var(--bg-main);
       color: var(--charcoal);
       line-height: 1.6;
+      font-size: 16px;
     }
     
     a { color: var(--main-red); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
     
     .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
     
@@ -69,8 +107,19 @@
     .logo:hover { text-decoration: none; }
     .logo svg { width: 40px; height: 40px; }
     
-    .back-link { color: var(--light-rose); font-weight: 600; }
-    .back-link:hover { color: var(--gold); }
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    
+    .back-link:hover {
+      color: var(--gold);
+      background: rgba(255,255,255,0.1);
+      text-decoration: none;
+    }
     
     /* Hero */
     .hero {
@@ -124,7 +173,7 @@
     }
     
     .legal-box li {
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       line-height: 1.7;
     }
     
@@ -158,13 +207,53 @@
       margin-bottom: 20px;
     }
     
-    .footer-links a { color: var(--rose); }
+    .footer-links a {
+      color: var(--rose);
+      padding: 8px;
+    }
+    
     .footer-links a:hover { color: var(--gold); }
     .footer p { opacity: 0.7; font-size: 0.9rem; }
     
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background: var(--main-red);
+      transform: translateY(-4px);
+    }
+    
     @media (max-width: 768px) {
+      body { font-size: 17px; }
       .hero h1 { font-size: 1.75rem; }
       .legal-box { padding: 24px; }
+      .footer-links { gap: 16px; }
+      .back-to-top { bottom: 16px; right: 16px; }
     }
   </style>
 </head>
@@ -188,7 +277,7 @@
   <!-- Hero -->
   <section class="hero">
     <h1>📜 Terms of Service</h1>
-    <p>Last Updated: December 2, 2025</p>
+    <p>Last Updated: December 13, 2025</p>
   </section>
   
   <!-- Content -->
@@ -269,34 +358,37 @@
         <h2>7. Privacy</h2>
         <p>Your privacy is important to us. Please review our <a href="privacy.html">Privacy Policy</a> to understand how we collect, use, and protect your information.</p>
         
-        <h2>8. Disclaimers</h2>
+        <h2>8. Advertising</h2>
+        <p>The Service may display third-party advertisements. By using the Service, you agree to the display of such advertisements. See our <a href="disclaimer.html">Disclaimer</a> for more information about advertising on our platform.</p>
         
-        <h3>8.1 Service Availability</h3>
+        <h2>9. Disclaimers</h2>
+        
+        <h3>9.1 Service Availability</h3>
         <p>We strive to maintain reliable service but do not guarantee uninterrupted access. The Service is provided "as is" without warranties of any kind.</p>
         
-        <h3>8.2 User Interactions</h3>
+        <h3>9.2 User Interactions</h3>
         <p>We are not responsible for the conduct of users. You interact with others at your own risk. Please report any concerning behavior.</p>
         
-        <h3>8.3 Third-Party Content</h3>
+        <h3>9.3 Third-Party Content</h3>
         <p>We are not responsible for content or services provided by third parties, including linked websites.</p>
         
-        <h2>9. Limitation of Liability</h2>
+        <h2>10. Limitation of Liability</h2>
         <p>To the maximum extent permitted by law, ChatSpheres shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Service.</p>
         <p>Our total liability shall not exceed the amount you paid to us in the 12 months preceding the claim.</p>
         
-        <h2>10. Indemnification</h2>
+        <h2>11. Indemnification</h2>
         <p>You agree to indemnify and hold harmless ChatSpheres, its officers, directors, employees, and agents from any claims, damages, or expenses arising from your use of the Service or violation of these Terms.</p>
         
-        <h2>11. Dispute Resolution</h2>
+        <h2>12. Dispute Resolution</h2>
         <p>Any disputes arising from these Terms or your use of the Service shall be resolved through binding arbitration in accordance with the rules of the American Arbitration Association. You waive any right to participate in class action lawsuits.</p>
         
-        <h2>12. Changes to Terms</h2>
+        <h2>13. Changes to Terms</h2>
         <p>We may update these Terms periodically. We will notify you of material changes by posting a notice on our website or sending an email. Continued use of the Service after changes constitutes acceptance of the new Terms.</p>
         
-        <h2>13. Governing Law</h2>
+        <h2>14. Governing Law</h2>
         <p>These Terms are governed by the laws of the United States, without regard to conflict of law principles.</p>
         
-        <h2>14. Contact Us</h2>
+        <h2>15. Contact Us</h2>
         <p>For questions about these Terms:</p>
         <ul>
           <li><strong>Email:</strong> <a href="mailto:chatspheres.worldwide@mail.com">chatspheres.worldwide@mail.com</a></li>
@@ -317,9 +409,30 @@
       <a href="about.html">About</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
       <a href="contact.html">Contact</a>
     </div>
     <p>© 2025 ChatSpheres. All rights reserved.</p>
   </footer>
+  
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+      if (window.pageYOffset > 400) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
 </body>
 </html>
