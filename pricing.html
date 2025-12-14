@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing - Free & Pro Plans | ChatSpheres</title>
+  <meta name="description" content="ChatSpheres pricing: Free plan with generous features, Pro plan for power users. Compare plans and find the right option for you.">
+  
+  <link rel="canonical" href="https://chatspheres.com/pricing.html">
+  
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <meta property="og:title" content="Pricing - Free & Pro Plans | ChatSpheres">
+  <meta property="og:description" content="Compare ChatSpheres Free and Pro plans. Find the right option for you.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/pricing.html">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EPricing Plans%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFE7DD;
+      --green: #22c55e;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    
+    a { color: var(--main-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
+    
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    
+    .header { background: var(--charcoal); padding: 16px 0; }
+    
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover { text-decoration: none; }
+    .logo svg { width: 40px; height: 40px; }
+    
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+    }
+    
+    .back-link:hover { color: var(--gold); background: rgba(255,255,255,0.1); text-decoration: none; }
+    
+    .hero {
+      background: linear-gradient(135deg, var(--light-rose) 0%, var(--rose) 100%);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    
+    .hero h1 { font-size: 2.75rem; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9; }
+    
+    .section { padding: 80px 20px; }
+    
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    .pricing-card {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 40px;
+      border: 3px solid var(--rose);
+      position: relative;
+    }
+    
+    .pricing-card.featured {
+      border-color: var(--gold);
+      transform: scale(1.03);
+    }
+    
+    .popular-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: var(--charcoal);
+      padding: 6px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    
+    .plan-name {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+    
+    .plan-price {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    
+    .price-amount {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--main-red);
+    }
+    
+    .price-period {
+      font-size: 1rem;
+      opacity: 0.7;
+    }
+    
+    .plan-description {
+      text-align: center;
+      margin-bottom: 24px;
+      opacity: 0.85;
+    }
+    
+    .plan-features {
+      list-style: none;
+      margin-bottom: 32px;
+    }
+    
+    .plan-features li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--rose);
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    
+    .plan-features li:last-child { border-bottom: none; }
+    
+    .check { color: var(--green); font-size: 1.25rem; }
+    .cross { color: #ccc; font-size: 1.25rem; }
+    
+    .plan-btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      text-align: center;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.2s;
+    }
+    
+    .plan-btn-primary {
+      background: var(--gold);
+      color: var(--charcoal);
+    }
+    
+    .plan-btn-primary:hover {
+      background: var(--main-red);
+      color: white;
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+    
+    .plan-btn-secondary {
+      background: var(--charcoal);
+      color: var(--light-rose);
+    }
+    
+    .plan-btn-secondary:hover {
+      background: var(--main-red);
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+    
+    .faq-section {
+      max-width: 700px;
+      margin: 60px auto 0;
+    }
+    
+    .faq-section h2 {
+      text-align: center;
+      font-size: 1.75rem;
+      margin-bottom: 32px;
+    }
+    
+    .faq-item {
+      background: var(--light-rose);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      border: 2px solid var(--rose);
+    }
+    
+    .faq-item h4 { margin-bottom: 8px; color: var(--main-red); }
+    .faq-item p { opacity: 0.85; margin: 0; }
+    
+    .gems-section {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 60px 20px;
+      text-align: center;
+      margin-top: 60px;
+      border-radius: 24px;
+    }
+    
+    .gems-section h2 { margin-bottom: 16px; }
+    .gems-section p { opacity: 0.9; max-width: 600px; margin: 0 auto 24px; }
+    
+    .gems-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    
+    .gem-pack {
+      background: rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 20px;
+      border: 2px solid var(--rose);
+    }
+    
+    .gem-amount { font-size: 1.75rem; font-weight: 800; color: var(--gold); }
+    .gem-price { opacity: 0.8; font-size: 0.95rem; }
+    
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .footer-links a { color: var(--rose); padding: 8px; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer p { opacity: 0.7; font-size: 0.9rem; }
+    
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { background: var(--main-red); transform: translateY(-4px); }
+    
+    @media (max-width: 768px) {
+      body { font-size: 17px; }
+      .hero, .section { padding: 48px 20px; }
+      .hero h1 { font-size: 2rem; }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .pricing-card.featured { transform: none; }
+      .gems-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      <a href="/" class="back-link">← Back to Home</a>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <h1>💎 Simple, Transparent Pricing</h1>
+    <p>Start free. Upgrade when you're ready. No hidden fees.</p>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3 class="plan-name">Free</h3>
+          <div class="plan-price">
+            <span class="price-amount">$0</span>
+            <span class="price-period">forever</span>
+          </div>
+          <p class="plan-description">Everything you need to start having meaningful conversations.</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Browse all topic spheres</li>
+            <li><span class="check">✓</span> Join unlimited video rooms</li>
+            <li><span class="check">✓</span> Create your own rooms</li>
+            <li><span class="check">✓</span> Spectate conversations</li>
+            <li><span class="check">✓</span> Send & receive tips</li>
+            <li><span class="check">✓</span> 30-minute room sessions</li>
+            <li><span class="cross">✕</span> Recording</li>
+            <li><span class="cross">✕</span> Priority matching</li>
+            <li><span class="cross">✕</span> Ad-free experience</li>
+          </ul>
+          <a href="https://sphere.chatspheres.com/signup.html" class="plan-btn plan-btn-secondary">Get Started Free</a>
+        </div>
+        
+        <div class="pricing-card featured">
+          <span class="popular-badge">Most Popular</span>
+          <h3 class="plan-name">Pro</h3>
+          <div class="plan-price">
+            <span class="price-amount">$9</span>
+            <span class="price-period">/month</span>
+          </div>
+          <p class="plan-description">For power users who want the full ChatSpheres experience.</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Everything in Free</li>
+            <li><span class="check">✓</span> 2-hour room sessions</li>
+            <li><span class="check">✓</span> Record conversations</li>
+            <li><span class="check">✓</span> Permanent recording storage</li>
+            <li><span class="check">✓</span> Priority matching</li>
+            <li><span class="check">✓</span> Ad-free experience</li>
+            <li><span class="check">✓</span> Custom profile badge</li>
+            <li><span class="check">✓</span> Early access to new features</li>
+            <li><span class="check">✓</span> Priority support</li>
+          </ul>
+          <a href="https://sphere.chatspheres.com/signup.html" class="plan-btn plan-btn-primary">Start Pro Trial</a>
+        </div>
+      </div>
+      
+      <div class="gems-section">
+        <h2>💎 Gems - Virtual Currency</h2>
+        <p>Gems let you tip creators, access paid rooms, and more. Earn them through activity or purchase directly.</p>
+        <div class="gems-grid">
+          <div class="gem-pack">
+            <div class="gem-amount">100</div>
+            <div class="gem-price">$4.99</div>
+          </div>
+          <div class="gem-pack">
+            <div class="gem-amount">250</div>
+            <div class="gem-price">$9.99</div>
+          </div>
+          <div class="gem-pack">
+            <div class="gem-amount">500</div>
+            <div class="gem-price">$17.99</div>
+          </div>
+          <div class="gem-pack">
+            <div class="gem-amount">1000</div>
+            <div class="gem-price">$29.99</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-section">
+        <h2>Pricing FAQ</h2>
+        
+        <div class="faq-item">
+          <h4>Can I cancel anytime?</h4>
+          <p>Yes! Cancel your Pro subscription anytime. You'll keep Pro benefits until the end of your billing period.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4>Is there a free trial for Pro?</h4>
+          <p>Yes, new users get a 7-day free trial of Pro features. No credit card required to start.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4>What payment methods do you accept?</h4>
+          <p>We accept all major credit cards, debit cards, and PayPal through our secure payment processor, Stripe.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4>Do Gems expire?</h4>
+          <p>No, purchased Gems never expire. Earned Gems may have different terms—see our Terms of Service for details.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4>Can I get a refund?</h4>
+          <p>We offer refunds within 48 hours of initial subscription purchase. Gem purchases are non-refundable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="features.html">Features</a>
+      <a href="faq.html">FAQ</a>
+      <a href="terms.html">Terms</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 ChatSpheres. All rights reserved.</p>
+  </footer>
+  
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', function() {
+      backToTopBtn.classList.toggle('visible', window.pageYOffset > 400);
+    });
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

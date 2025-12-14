@@ -6,8 +6,42 @@
   <title>Privacy Policy - ChatSpheres</title>
   <meta name="description" content="ChatSpheres Privacy Policy - Learn how we collect, use, and protect your personal data.">
   
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://chatspheres.com/privacy.html">
+  
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Privacy Policy - ChatSpheres">
+  <meta property="og:description" content="Learn how ChatSpheres collects, uses, and protects your personal data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/privacy.html">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ccircle cx='520' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ccircle cx='580' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ctext x='600' y='380' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3Ctext x='600' y='450' text-anchor='middle' font-family='Arial' font-size='28' fill='%23e63946'%3EPrivacy Policy%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy - ChatSpheres">
+  <meta name="twitter:description" content="Learn how ChatSpheres collects, uses, and protects your personal data.">
+  <meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3C/svg%3E">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "description": "ChatSpheres Privacy Policy - Learn how we collect, use, and protect your personal data.",
+    "url": "https://chatspheres.com/privacy.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "ChatSpheres",
+      "url": "https://chatspheres.com"
+    }
+  }
+  </script>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,15 +63,19 @@
     
     * { margin: 0; padding: 0; box-sizing: border-box; }
     
+    html { scroll-behavior: smooth; }
+    
     body {
       font-family: 'Nunito', sans-serif;
       background: var(--bg-main);
       color: var(--charcoal);
       line-height: 1.6;
+      font-size: 16px;
     }
     
     a { color: var(--main-red); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
     
     .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
     
@@ -69,8 +107,19 @@
     .logo:hover { text-decoration: none; }
     .logo svg { width: 40px; height: 40px; }
     
-    .back-link { color: var(--light-rose); font-weight: 600; }
-    .back-link:hover { color: var(--gold); }
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    
+    .back-link:hover {
+      color: var(--gold);
+      background: rgba(255,255,255,0.1);
+      text-decoration: none;
+    }
     
     /* Hero */
     .hero {
@@ -124,7 +173,7 @@
     }
     
     .legal-box li {
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       line-height: 1.7;
     }
     
@@ -138,17 +187,24 @@
     
     .highlight-box p { margin: 0; font-weight: 600; }
     
+    /* Responsive Tables */
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 24px 0;
+      -webkit-overflow-scrolling: touch;
+    }
+    
     .data-table {
       width: 100%;
+      min-width: 500px;
       border-collapse: collapse;
-      margin: 24px 0;
       background: var(--bg-main);
       border-radius: 12px;
       overflow: hidden;
     }
     
     .data-table th, .data-table td {
-      padding: 12px 16px;
+      padding: 14px 16px;
       text-align: left;
       border-bottom: 1px solid var(--rose);
     }
@@ -176,15 +232,54 @@
       margin-bottom: 20px;
     }
     
-    .footer-links a { color: var(--rose); }
+    .footer-links a {
+      color: var(--rose);
+      padding: 8px;
+    }
+    
     .footer-links a:hover { color: var(--gold); }
     .footer p { opacity: 0.7; font-size: 0.9rem; }
     
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background: var(--main-red);
+      transform: translateY(-4px);
+    }
+    
     @media (max-width: 768px) {
+      body { font-size: 17px; }
       .hero h1 { font-size: 1.75rem; }
       .legal-box { padding: 24px; }
-      .data-table { font-size: 0.9rem; }
-      .data-table th, .data-table td { padding: 8px 12px; }
+      .data-table th, .data-table td { padding: 10px 12px; font-size: 0.9rem; }
+      .footer-links { gap: 16px; }
+      .back-to-top { bottom: 16px; right: 16px; }
     }
   </style>
 </head>
@@ -208,7 +303,7 @@
   <!-- Hero -->
   <section class="hero">
     <h1>🔒 Privacy Policy</h1>
-    <p>Last Updated: December 2, 2025</p>
+    <p>Last Updated: December 13, 2025</p>
   </section>
   
   <!-- Content -->
@@ -226,62 +321,66 @@
         <h2>2. Information We Collect</h2>
         
         <h3>2.1 Information You Provide</h3>
-        <table class="data-table">
-          <tr>
-            <th>Data Type</th>
-            <th>Examples</th>
-            <th>Purpose</th>
-          </tr>
-          <tr>
-            <td><strong>Account Info</strong></td>
-            <td>Email, username, password, profile picture</td>
-            <td>Account creation & authentication</td>
-          </tr>
-          <tr>
-            <td><strong>Profile Data</strong></td>
-            <td>Display name, bio, avatar</td>
-            <td>Personalization & social features</td>
-          </tr>
-          <tr>
-            <td><strong>Payment Info</strong></td>
-            <td>Billing address, payment method (via Stripe)</td>
-            <td>Processing purchases & payouts</td>
-          </tr>
-          <tr>
-            <td><strong>Communication</strong></td>
-            <td>Support emails, feedback</td>
-            <td>Customer service</td>
-          </tr>
-        </table>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <tr>
+              <th>Data Type</th>
+              <th>Examples</th>
+              <th>Purpose</th>
+            </tr>
+            <tr>
+              <td><strong>Account Info</strong></td>
+              <td>Email, username, password, profile picture</td>
+              <td>Account creation & authentication</td>
+            </tr>
+            <tr>
+              <td><strong>Profile Data</strong></td>
+              <td>Display name, bio, avatar</td>
+              <td>Personalization & social features</td>
+            </tr>
+            <tr>
+              <td><strong>Payment Info</strong></td>
+              <td>Billing address, payment method (via Stripe)</td>
+              <td>Processing purchases & payouts</td>
+            </tr>
+            <tr>
+              <td><strong>Communication</strong></td>
+              <td>Support emails, feedback</td>
+              <td>Customer service</td>
+            </tr>
+          </table>
+        </div>
         
         <h3>2.2 Information We Automatically Collect</h3>
-        <table class="data-table">
-          <tr>
-            <th>Data Type</th>
-            <th>Examples</th>
-            <th>Purpose</th>
-          </tr>
-          <tr>
-            <td><strong>Device Info</strong></td>
-            <td>Browser type, OS, device ID</td>
-            <td>Service optimization & security</td>
-          </tr>
-          <tr>
-            <td><strong>Usage Data</strong></td>
-            <td>Pages visited, features used, session duration</td>
-            <td>Analytics & improvement</td>
-          </tr>
-          <tr>
-            <td><strong>IP Address</strong></td>
-            <td>Your IP address</td>
-            <td>Security, fraud prevention, approximate location</td>
-          </tr>
-          <tr>
-            <td><strong>Cookies</strong></td>
-            <td>Session cookies, preference cookies</td>
-            <td>Authentication & preferences</td>
-          </tr>
-        </table>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <tr>
+              <th>Data Type</th>
+              <th>Examples</th>
+              <th>Purpose</th>
+            </tr>
+            <tr>
+              <td><strong>Device Info</strong></td>
+              <td>Browser type, OS, device ID</td>
+              <td>Service optimization & security</td>
+            </tr>
+            <tr>
+              <td><strong>Usage Data</strong></td>
+              <td>Pages visited, features used, session duration</td>
+              <td>Analytics & improvement</td>
+            </tr>
+            <tr>
+              <td><strong>IP Address</strong></td>
+              <td>Your IP address</td>
+              <td>Security, fraud prevention, approximate location</td>
+            </tr>
+            <tr>
+              <td><strong>Cookies</strong></td>
+              <td>Session cookies, preference cookies</td>
+              <td>Authentication & preferences</td>
+            </tr>
+          </table>
+        </div>
         
         <h3>2.3 Video & Audio Content</h3>
         <ul>
@@ -299,13 +398,14 @@
           <li><strong>Communicate:</strong> Send service updates, marketing (with consent), and support responses</li>
           <li><strong>Ensure Safety:</strong> Detect fraud, enforce policies, protect users</li>
           <li><strong>Legal Compliance:</strong> Comply with laws, respond to legal requests</li>
+          <li><strong>Display Advertising:</strong> Show relevant ads through Google AdSense (with consent)</li>
         </ul>
         
         <h2>4. Data Sharing & Disclosure</h2>
         
         <h3>4.1 We Share Data With:</h3>
         <ul>
-          <li><strong>Service Providers:</strong> Stripe (payments), Supabase (database), LiveKit (video), Netlify (hosting)</li>
+          <li><strong>Service Providers:</strong> Stripe (payments), Supabase (database), LiveKit (video), Netlify (hosting), Google AdSense (advertising)</li>
           <li><strong>Other Users:</strong> Your public profile, video presence when in rooms</li>
           <li><strong>Legal Authorities:</strong> When required by law or to protect rights/safety</li>
         </ul>
@@ -318,36 +418,38 @@
         </ul>
         
         <h2>5. Data Retention</h2>
-        <table class="data-table">
-          <tr>
-            <th>Data Type</th>
-            <th>Retention Period</th>
-          </tr>
-          <tr>
-            <td>Account Information</td>
-            <td>Until you delete your account</td>
-          </tr>
-          <tr>
-            <td>Video Recordings (Free)</td>
-            <td>30 days</td>
-          </tr>
-          <tr>
-            <td>Video Recordings (Pro)</td>
-            <td>Permanent (unless deleted)</td>
-          </tr>
-          <tr>
-            <td>Transcripts</td>
-            <td>Indefinite (for search)</td>
-          </tr>
-          <tr>
-            <td>Payment Records</td>
-            <td>7 years (legal requirement)</td>
-          </tr>
-          <tr>
-            <td>Analytics Data</td>
-            <td>26 months</td>
-          </tr>
-        </table>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <tr>
+              <th>Data Type</th>
+              <th>Retention Period</th>
+            </tr>
+            <tr>
+              <td>Account Information</td>
+              <td>Until you delete your account</td>
+            </tr>
+            <tr>
+              <td>Video Recordings (Free)</td>
+              <td>30 days</td>
+            </tr>
+            <tr>
+              <td>Video Recordings (Pro)</td>
+              <td>Permanent (unless deleted)</td>
+            </tr>
+            <tr>
+              <td>Transcripts</td>
+              <td>Indefinite (for search)</td>
+            </tr>
+            <tr>
+              <td>Payment Records</td>
+              <td>7 years (legal requirement)</td>
+            </tr>
+            <tr>
+              <td>Analytics Data</td>
+              <td>26 months</td>
+            </tr>
+          </table>
+        </div>
         
         <h2>6. Cookies & Tracking</h2>
         
@@ -356,10 +458,21 @@
           <li><strong>Essential Cookies:</strong> Required for authentication and core functionality</li>
           <li><strong>Preference Cookies:</strong> Remember your settings and preferences</li>
           <li><strong>Analytics Cookies:</strong> Help us understand how you use the platform</li>
+          <li><strong>Advertising Cookies:</strong> Used by Google AdSense to serve relevant ads (with consent)</li>
         </ul>
         
         <h3>6.2 Managing Cookies</h3>
-        <p>You can control cookies through your browser settings. Note that disabling essential cookies may prevent some features from working.</p>
+        <p>You can control cookies through our cookie consent banner or your browser settings. Note that disabling essential cookies may prevent some features from working.</p>
+        
+        <h3>6.3 Google AdSense & Advertising</h3>
+        <p>We use Google AdSense to display advertisements on our website. Google AdSense uses cookies to serve ads based on your prior visits to our website or other websites. Here's what you should know:</p>
+        <ul>
+          <li><strong>DoubleClick Cookie:</strong> Google uses the DoubleClick cookie to serve ads based on your visit to this site and/or other sites on the Internet.</li>
+          <li><strong>Personalized Ads:</strong> Google may use information about your visits to this and other websites to provide relevant advertisements about goods and services that may interest you.</li>
+          <li><strong>Opt-Out Options:</strong> You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
+          <li><strong>NAI Opt-Out:</strong> You can also opt out of third-party vendor cookies by visiting the <a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener">Network Advertising Initiative opt-out page</a>.</li>
+        </ul>
+        <p>For more information about how Google uses data when you use our site, please visit: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data when you use our partners' sites or apps</a>.</p>
         
         <h2>7. Your Rights</h2>
         
@@ -445,12 +558,34 @@
   <footer class="footer">
     <div class="footer-links">
       <a href="/">Home</a>
+      <a href="features.html">Features</a>
+      <a href="spheres.html">Spheres</a>
+      <a href="guides/">Guides</a>
+      <a href="blog/">Blog</a>
       <a href="about.html">About</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
       <a href="contact.html">Contact</a>
     </div>
-    <p>© 2025 ChatSpheres. All rights reserved.</p>
+    <p>© 2025 ChatSpheres. All rights reserved. | <a href="advertising.html" style="color: var(--rose);">Advertising Disclosure</a></p>
   </footer>
+  
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+      if (window.pageYOffset > 400) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
 </body>
 </html>

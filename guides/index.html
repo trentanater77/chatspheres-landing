@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guides & Resources - Learn to Connect Better | ChatSpheres</title>
+  <meta name="description" content="ChatSpheres guides and resources: conversation tips, video chat setup, safety advice, mental health resources, and more to help you connect meaningfully.">
+  
+  <link rel="canonical" href="https://chatspheres.com/guides/">
+  
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <meta property="og:title" content="Guides & Resources | ChatSpheres">
+  <meta property="og:description" content="Learn to connect better with our guides and resources.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/guides/">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EGuides and Resources%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFE7DD;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    
+    a { color: var(--main-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    
+    .header { background: var(--charcoal); padding: 16px 0; }
+    
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover { text-decoration: none; }
+    .logo svg { width: 40px; height: 40px; }
+    
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+    }
+    
+    .back-link:hover { color: var(--gold); background: rgba(255,255,255,0.1); text-decoration: none; }
+    
+    .hero {
+      background: linear-gradient(135deg, var(--light-rose) 0%, var(--rose) 100%);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    
+    .hero h1 { font-size: 2.75rem; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9; }
+    
+    .section { padding: 80px 20px; }
+    
+    .section-title {
+      font-size: 1.75rem;
+      margin-bottom: 32px;
+      color: var(--main-red);
+    }
+    
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    
+    .guide-card {
+      background: var(--light-rose);
+      border-radius: 20px;
+      padding: 28px;
+      border: 3px solid var(--rose);
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .guide-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(34, 34, 59, 0.15);
+    }
+    
+    .guide-icon { font-size: 2.5rem; margin-bottom: 16px; }
+    
+    .guide-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--charcoal);
+    }
+    
+    .guide-card p {
+      flex: 1;
+      opacity: 0.8;
+      margin-bottom: 16px;
+      line-height: 1.7;
+    }
+    
+    .guide-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      background: var(--gold);
+      color: var(--charcoal);
+      border-radius: 999px;
+      font-weight: 700;
+      transition: all 0.2s;
+      align-self: flex-start;
+    }
+    
+    .guide-link:hover {
+      background: var(--main-red);
+      color: white;
+      text-decoration: none;
+    }
+    
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .footer-links a { color: var(--rose); padding: 8px; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer p { opacity: 0.7; font-size: 0.9rem; }
+    
+    @media (max-width: 768px) {
+      body { font-size: 17px; }
+      .hero { padding: 48px 20px; }
+      .hero h1 { font-size: 2rem; }
+      .section { padding: 48px 20px; }
+      .guides-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      <a href="/" class="back-link">← Back to Home</a>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <h1>📚 Guides & Resources</h1>
+    <p>Everything you need to have better conversations and make meaningful connections.</p>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Conversation Skills</h2>
+      <div class="guides-grid">
+        <div class="guide-card">
+          <div class="guide-icon">💬</div>
+          <h3>10 Tips for Meaningful Conversations</h3>
+          <p>Master the art of connecting with others through video chat. Learn active listening, thoughtful questioning, and more.</p>
+          <a href="conversation-tips.html" class="guide-link">Read Guide →</a>
+        </div>
+        
+        <div class="guide-card">
+          <div class="guide-icon">👂</div>
+          <h3>The Art of Active Listening</h3>
+          <p>Learn how to make others feel truly heard. Techniques for focused attention and empathetic responses.</p>
+          <a href="active-listening.html" class="guide-link">Read Guide →</a>
+        </div>
+        
+        <div class="guide-card">
+          <div class="guide-icon">❓</div>
+          <h3>50+ Conversation Starters</h3>
+          <p>Never run out of things to say. Questions organized by category to spark meaningful discussions.</p>
+          <a href="conversation-starters.html" class="guide-link">Read Guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section" style="background: var(--light-rose);">
+    <div class="container">
+      <h2 class="section-title">Getting Started</h2>
+      <div class="guides-grid">
+        <div class="guide-card" style="background: var(--bg-main);">
+          <div class="guide-icon">📷</div>
+          <h3>How to Set Up Your Video Space</h3>
+          <p>Lighting, audio, camera positioning, and background tips for professional-quality video calls.</p>
+          <a href="video-chat-setup.html" class="guide-link">Read Guide →</a>
+        </div>
+        
+        <div class="guide-card" style="background: var(--bg-main);">
+          <div class="guide-icon">🎯</div>
+          <h3>Overcoming Camera Shyness</h3>
+          <p>Nervous about video? Practical strategies to build confidence and feel comfortable on camera.</p>
+          <a href="overcoming-camera-shyness.html" class="guide-link">Read Guide →</a>
+        </div>
+        
+        <div class="guide-card" style="background: var(--bg-main);">
+          <div class="guide-icon">❤️</div>
+          <h3>Building Genuine Connections</h3>
+          <p>How to form real, lasting relationships through video conversations online.</p>
+          <a href="building-connections.html" class="guide-link">Read Guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Safety & Wellbeing</h2>
+      <div class="guides-grid">
+        <div class="guide-card">
+          <div class="guide-icon">🛡️</div>
+          <h3>Staying Safe Online</h3>
+          <p>Protect your privacy, recognize red flags, and stay safe while connecting with new people.</p>
+          <a href="online-safety.html" class="guide-link">Read Guide →</a>
+        </div>
+        
+        <div class="guide-card">
+          <div class="guide-icon">💚</div>
+          <h3>Mental Health Resources</h3>
+          <p>Crisis hotlines, support resources, and self-care tips. Your wellbeing matters.</p>
+          <a href="mental-health-resources.html" class="guide-link">Read Guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/features.html">Features</a>
+      <a href="/spheres.html">Spheres</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <p>© 2025 ChatSpheres. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -6,8 +6,48 @@
   <title>About ChatSpheres | Talk with Purpose. Connect with Heart.</title>
   <meta name="description" content="Learn about ChatSpheres - topic-driven spheres for meaningful 1-on-1 video conversations.">
   
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://chatspheres.com/about.html">
+  
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="About ChatSpheres - Talk with Purpose. Connect with Heart.">
+  <meta property="og:description" content="Learn about ChatSpheres - topic-driven spheres for meaningful 1-on-1 video conversations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/about.html">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ccircle cx='520' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ccircle cx='580' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ctext x='600' y='380' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3Ctext x='600' y='450' text-anchor='middle' font-family='Arial' font-size='28' fill='%23e63946'%3EAbout Us%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About ChatSpheres - Talk with Purpose. Connect with Heart.">
+  <meta name="twitter:description" content="Learn about ChatSpheres - topic-driven spheres for meaningful 1-on-1 video conversations.">
+  <meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3C/svg%3E">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About ChatSpheres",
+    "description": "Learn about ChatSpheres - topic-driven spheres for meaningful 1-on-1 video conversations.",
+    "url": "https://chatspheres.com/about.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "ChatSpheres",
+      "url": "https://chatspheres.com"
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "ChatSpheres",
+      "url": "https://chatspheres.com",
+      "description": "Topic-driven spheres for meaningful 1-on-1 video conversations. Talk with purpose. Connect with heart."
+    }
+  }
+  </script>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,15 +69,19 @@
     
     * { margin: 0; padding: 0; box-sizing: border-box; }
     
+    html { scroll-behavior: smooth; }
+    
     body {
       font-family: 'Nunito', sans-serif;
       background: var(--bg-main);
       color: var(--charcoal);
       line-height: 1.6;
+      font-size: 16px;
     }
     
     a { color: var(--main-red); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
     
     .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
     
@@ -72,9 +116,16 @@
     .back-link {
       color: var(--light-rose);
       font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+      transition: background 0.2s;
     }
     
-    .back-link:hover { color: var(--gold); }
+    .back-link:hover {
+      color: var(--gold);
+      background: rgba(255,255,255,0.1);
+      text-decoration: none;
+    }
     
     /* Hero */
     .hero {
@@ -133,7 +184,7 @@
     }
     
     .mission-box p {
-      font-size: 1.2rem;
+      font-size: 1.3rem;
       font-style: italic;
       margin: 0;
     }
@@ -141,7 +192,7 @@
     /* Values */
     .values-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 24px;
       margin: 40px 0;
     }
@@ -149,24 +200,26 @@
     .value-card {
       background: var(--light-rose);
       border-radius: 16px;
-      padding: 24px;
+      padding: 28px;
       border: 2px solid var(--rose);
     }
     
     .value-icon {
-      font-size: 2rem;
-      margin-bottom: 12px;
+      font-size: 2.5rem;
+      margin-bottom: 16px;
     }
     
     .value-card h4 {
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
     }
     
     .value-card p {
-      font-size: 0.95rem;
+      font-size: 1rem;
       margin: 0;
       opacity: 0.8;
+      line-height: 1.7;
     }
     
     /* How Different */
@@ -190,27 +243,32 @@
     }
     
     .difference-list li {
-      padding: 20px 0;
+      padding: 24px 0;
       border-bottom: 1px solid rgba(255, 182, 185, 0.2);
       display: flex;
-      gap: 16px;
+      gap: 20px;
       align-items: flex-start;
     }
     
     .difference-list li:last-child { border-bottom: none; }
     
-    .difference-icon { font-size: 1.5rem; flex-shrink: 0; }
+    .difference-icon {
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
     
     .difference-text h4 {
       font-weight: 700;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
       color: var(--gold);
+      font-size: 1.1rem;
     }
     
     .difference-text p {
       margin: 0;
       opacity: 0.8;
-      font-size: 0.95rem;
+      font-size: 1rem;
+      line-height: 1.7;
     }
     
     /* CTA */
@@ -234,13 +292,15 @@
     
     .cta-btn {
       display: inline-block;
-      padding: 14px 32px;
+      padding: 16px 32px;
       border-radius: 999px;
       font-weight: 700;
       text-decoration: none;
       transition: all 0.2s;
       background: var(--charcoal);
       color: var(--light-rose);
+      font-size: 1.1rem;
+      min-height: 48px;
     }
     
     .cta-btn:hover {
@@ -268,17 +328,56 @@
     
     .footer-links a {
       color: var(--rose);
+      padding: 8px;
     }
     
     .footer-links a:hover { color: var(--gold); }
-    
     .footer p { opacity: 0.7; font-size: 0.9rem; }
     
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background: var(--main-red);
+      transform: translateY(-4px);
+    }
+    
     @media (max-width: 768px) {
+      body { font-size: 17px; }
       .hero h1 { font-size: 1.75rem; }
-      .hero { padding: 40px 20px; }
+      .hero { padding: 48px 20px; }
       .content h2 { font-size: 1.5rem; }
       .values-grid { grid-template-columns: 1fr; }
+      .how-different { padding: 48px 20px; }
+      .cta { padding: 48px 20px; }
+      .cta h2 { font-size: 1.75rem; }
+      .footer-links { gap: 16px; }
+      .back-to-top { bottom: 16px; right: 16px; }
     }
   </style>
 </head>
@@ -320,9 +419,15 @@
       </p>
       
       <div class="mission-box">
-        <h3>Our Tagline</h3>
+        <h3>Our Mission</h3>
         <p>"Talk with purpose. Connect with heart."</p>
+        <p style="margin-top: 12px; font-size: 0.95rem; opacity: 0.9;">We believe that meaningful human connection is essential to wellbeing, and that technology should bring people together—not isolate them further. ChatSpheres exists to facilitate genuine conversations between real people on topics that matter.</p>
       </div>
+      
+      <h2>Our Story</h2>
+      <p>ChatSpheres was founded in 2025 with a simple observation: despite being more "connected" than ever through social media, people are lonelier than ever. We had hundreds of online friends but struggled to have a single deep conversation.</p>
+      <p>We built ChatSpheres to solve this problem. Instead of optimizing for engagement and scroll time like other platforms, we optimize for <strong>connection quality</strong>. Every feature we build asks the question: "Does this help two people have a more meaningful conversation?"</p>
+      <p>Today, ChatSpheres hosts conversations across dozens of topic spheres, from faith and philosophy to career advice and mental health support. Our community spans the globe, united by a desire for genuine human connection.</p>
       
       <h2>What We Believe</h2>
       
@@ -398,23 +503,65 @@
     </div>
   </section>
   
+  <!-- Company Info -->
+  <section class="content" style="padding-top: 0;">
+    <div class="container">
+      <h2>Company Information</h2>
+      <div class="company-info" style="background: var(--light-rose); border-radius: 20px; padding: 32px; border: 2px solid var(--rose); margin-top: 24px;">
+        <p><strong>Company Name:</strong> ChatSpheres</p>
+        <p><strong>Founded:</strong> 2025</p>
+        <p><strong>Type:</strong> Online Communication Platform</p>
+        <p><strong>Email:</strong> <a href="mailto:chatspheres.worldwide@mail.com">chatspheres.worldwide@mail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://chatspheres.com">https://chatspheres.com</a></p>
+        <p style="margin-top: 16px; opacity: 0.85;">ChatSpheres is a remote-first company dedicated to building technology that facilitates meaningful human connection. We operate globally with team members across multiple time zones.</p>
+      </div>
+      
+      <h2 style="margin-top: 48px;">Advertising Disclosure</h2>
+      <p>This website displays advertisements through Google AdSense and may display other third-party advertisements in the future. These ads help support our platform and allow us to offer free features to our users.</p>
+      <p>Advertisements are clearly distinguishable from our editorial content. We may earn revenue when visitors view or click on advertisements. This does not influence our content or recommendations.</p>
+      <p>For more information about how advertising data is used, please see our <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+  
   <!-- CTA -->
   <section class="cta">
     <h2>Ready to Have Better Conversations?</h2>
     <p>Join our community and find someone to talk to about what's on your mind.</p>
-    <a href="https://sphere.chatspheres.com/matchmaking.html" class="cta-btn">🎯 Find Your Match</a>
+    <a href="https://sphere.chatspheres.com/signup.html" class="cta-btn">🎯 Get Started Free</a>
   </section>
   
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-links">
       <a href="/">Home</a>
+      <a href="features.html">Features</a>
+      <a href="spheres.html">Spheres</a>
+      <a href="guides/">Guides</a>
+      <a href="blog/">Blog</a>
       <a href="about.html">About</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
       <a href="contact.html">Contact</a>
     </div>
     <p>© 2025 ChatSpheres. All rights reserved.</p>
   </footer>
+  
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+      if (window.pageYOffset > 400) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
 </body>
 </html>

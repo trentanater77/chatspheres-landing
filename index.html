@@ -7,14 +7,61 @@
   <meta name="description" content="ChatSpheres connects you with real people for meaningful 1-on-1 video conversations on topics you care about. Browse spheres, join rooms, and have real conversations.">
   <meta name="keywords" content="video chat, meaningful conversations, topic-based matching, video calls, connect with people, discussion platform, spheres">
   
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://chatspheres.com/">
+  
   <!-- Google AdSense -->
   <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
   
   <!-- Open Graph -->
   <meta property="og:title" content="ChatSpheres - Talk with Purpose. Connect with Heart.">
   <meta property="og:description" content="Connect with real people for meaningful 1-on-1 video conversations on topics you care about.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chatspheres.com">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ccircle cx='520' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ccircle cx='580' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ctext x='600' y='380' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3Ctext x='600' y='450' text-anchor='middle' font-family='Arial' font-size='28' fill='%23e63946'%3ETalk with Purpose. Connect with Heart.%3C/text%3E%3C/svg%3E">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ChatSpheres - Talk with Purpose. Connect with Heart.">
+  <meta name="twitter:description" content="Connect with real people for meaningful 1-on-1 video conversations on topics you care about.">
+  <meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ccircle cx='520' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ccircle cx='580' cy='200' r='50' stroke='%23e63946' stroke-width='8' fill='none'/%3E%3Ctext x='600' y='380' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3EChatSpheres%3C/text%3E%3Ctext x='600' y='450' text-anchor='middle' font-family='Arial' font-size='28' fill='%23e63946'%3ETalk with Purpose. Connect with Heart.%3C/text%3E%3C/svg%3E">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ChatSpheres",
+    "url": "https://chatspheres.com",
+    "description": "Topic-driven spheres for meaningful 1-on-1 video conversations. Talk with purpose. Connect with heart.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://sphere.chatspheres.com/explore?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ChatSpheres",
+    "url": "https://chatspheres.com",
+    "logo": "https://chatspheres.com/logo.png",
+    "description": "ChatSpheres connects you with real people for meaningful 1-on-1 video conversations on topics you care about.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "chatspheres.worldwide@mail.com",
+      "contactType": "customer support"
+    },
+    "sameAs": []
+  }
+  </script>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,11 +87,16 @@
       box-sizing: border-box;
     }
     
+    html {
+      scroll-behavior: smooth;
+    }
+    
     body {
       font-family: 'Nunito', sans-serif;
       background: var(--bg-main);
       color: var(--charcoal);
       line-height: 1.6;
+      font-size: 16px;
     }
     
     a {
@@ -54,6 +106,12 @@
     
     a:hover {
       text-decoration: underline;
+    }
+    
+    /* Focus states for accessibility */
+    a:focus, button:focus {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
     }
     
     .container {
@@ -96,6 +154,7 @@
       height: 40px;
     }
     
+    /* Desktop Navigation */
     .nav {
       display: flex;
       gap: 24px;
@@ -106,6 +165,7 @@
       color: var(--light-rose);
       font-weight: 600;
       transition: color 0.2s;
+      padding: 8px 4px;
     }
     
     .nav a:hover {
@@ -113,9 +173,27 @@
       text-decoration: none;
     }
     
+    /* Nav CTA Button - compact style for header */
+    .nav .cta-btn {
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      min-height: auto;
+      min-width: auto;
+      background: linear-gradient(135deg, var(--main-red) 0%, #ff6b6b 100%);
+      color: white;
+      box-shadow: 0 2px 8px rgba(230, 57, 70, 0.3);
+    }
+    
+    .nav .cta-btn:hover {
+      background: linear-gradient(135deg, var(--gold) 0%, #ffdd85 100%);
+      color: var(--charcoal);
+      box-shadow: 0 4px 12px rgba(255, 209, 102, 0.4);
+      transform: translateY(-2px);
+    }
+    
     .cta-btn {
       display: inline-block;
-      padding: 12px 28px;
+      padding: 14px 28px;
       border-radius: 999px;
       font-weight: 700;
       text-decoration: none;
@@ -125,6 +203,8 @@
       font-size: 1rem;
       background: var(--gold);
       color: var(--charcoal);
+      min-height: 48px;
+      min-width: 48px;
     }
     
     .cta-btn:hover {
@@ -142,6 +222,103 @@
     .btn-secondary:hover {
       background: var(--rose);
       text-decoration: none;
+    }
+    
+    /* Mobile Menu Button */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--light-rose);
+      font-size: 1.75rem;
+      cursor: pointer;
+      padding: 12px;
+      min-width: 48px;
+      min-height: 48px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    
+    .mobile-menu-btn:hover {
+      background: rgba(255,255,255,0.1);
+    }
+    
+    /* Mobile Navigation Overlay */
+    .mobile-nav-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(34, 34, 59, 0.95);
+      z-index: 200;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+    
+    .mobile-nav-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      gap: 24px;
+      padding: 20px;
+    }
+    
+    .mobile-nav a {
+      color: var(--light-rose);
+      font-size: 1.5rem;
+      font-weight: 700;
+      padding: 16px 32px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    
+    .mobile-nav a:hover {
+      color: var(--gold);
+    }
+    
+    .mobile-nav .cta-btn {
+      background: linear-gradient(135deg, var(--main-red) 0%, #ff6b6b 100%);
+      color: white;
+      border-radius: 999px;
+      padding: 18px 40px;
+      font-size: 1.25rem;
+      box-shadow: 0 4px 16px rgba(230, 57, 70, 0.4);
+      margin-top: 16px;
+    }
+    
+    .mobile-nav .cta-btn:hover {
+      background: linear-gradient(135deg, var(--gold) 0%, #ffdd85 100%);
+      color: var(--charcoal);
+      transform: scale(1.05);
+    }
+    
+    .mobile-nav-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: none;
+      border: none;
+      color: var(--light-rose);
+      font-size: 2rem;
+      cursor: pointer;
+      padding: 12px;
+      min-width: 48px;
+      min-height: 48px;
+      border-radius: 8px;
+    }
+    
+    .mobile-nav-close:hover {
+      background: rgba(255,255,255,0.1);
     }
     
     /* Hero Section */
@@ -195,7 +372,7 @@
     
     .features-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 32px;
     }
     
@@ -241,7 +418,7 @@
     
     .steps {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 40px;
       max-width: 900px;
       margin: 0 auto;
@@ -252,8 +429,8 @@
     }
     
     .step-number {
-      width: 60px;
-      height: 60px;
+      width: 64px;
+      height: 64px;
       background: var(--gold);
       color: var(--charcoal);
       border-radius: 50%;
@@ -273,6 +450,7 @@
     
     .step p {
       opacity: 0.8;
+      line-height: 1.7;
     }
     
     /* Spheres Section */
@@ -282,27 +460,29 @@
     
     .spheres-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 20px;
     }
     
     .sphere-tag {
       display: inline-flex;
-      padding: 12px 24px;
+      padding: 16px 24px;
       border-radius: 999px;
       font-size: 1rem;
       font-weight: 700;
       background: var(--gold);
       color: var(--charcoal);
-      transition: background 0.2s, color 0.2s;
+      transition: background 0.2s, color 0.2s, transform 0.2s;
       text-align: center;
       justify-content: center;
+      min-height: 48px;
     }
     
     .sphere-tag:hover {
       background: var(--main-red);
       color: var(--light-rose);
       text-decoration: none;
+      transform: translateY(-2px);
     }
     
     /* Use Cases */
@@ -321,7 +501,7 @@
       background: var(--bg-main);
       border: 2px solid var(--rose);
       border-radius: 16px;
-      padding: 24px;
+      padding: 28px;
     }
     
     .use-case h3 {
@@ -334,7 +514,8 @@
     
     .use-case p {
       opacity: 0.8;
-      font-size: 0.95rem;
+      font-size: 1rem;
+      line-height: 1.7;
     }
     
     /* CTA Section */
@@ -393,13 +574,15 @@
     }
     
     .footer-section li {
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     
     .footer-section a {
       color: var(--light-rose);
       opacity: 0.8;
       transition: opacity 0.2s;
+      padding: 4px 0;
+      display: inline-block;
     }
     
     .footer-section a:hover {
@@ -415,24 +598,143 @@
       font-size: 0.9rem;
     }
     
-    /* Mobile Menu */
-    .mobile-menu-btn {
-      display: none;
-      background: none;
-      border: none;
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
       color: var(--light-rose);
-      font-size: 1.5rem;
+      border: none;
+      border-radius: 50%;
       cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s, transform 0.2s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background: var(--main-red);
+      transform: translateY(-4px);
+    }
+    
+    /* Cookie Consent Banner */
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 20px;
+      z-index: 1000;
+      box-shadow: 0 -4px 20px rgba(34, 34, 59, 0.3);
+      display: none;
+    }
+    
+    .cookie-banner.show {
+      display: block;
+    }
+    
+    .cookie-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    
+    .cookie-text {
+      flex: 1;
+      min-width: 280px;
+    }
+    
+    .cookie-text h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--gold);
+    }
+    
+    .cookie-text p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+    
+    .cookie-text a {
+      color: var(--gold);
+    }
+    
+    .cookie-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    
+    .cookie-btn {
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+      min-height: 48px;
+    }
+    
+    .cookie-btn-accept {
+      background: var(--gold);
+      color: var(--charcoal);
+    }
+    
+    .cookie-btn-accept:hover {
+      background: var(--main-red);
+      color: var(--light-rose);
+    }
+    
+    .cookie-btn-decline {
+      background: transparent;
+      color: var(--light-rose);
+      border: 2px solid var(--light-rose);
+    }
+    
+    .cookie-btn-decline:hover {
+      background: var(--light-rose);
+      color: var(--charcoal);
     }
     
     /* Responsive */
     @media (max-width: 768px) {
+      body {
+        font-size: 17px;
+      }
+      
       .hero h1 {
         font-size: 2rem;
+        line-height: 1.2;
       }
       
       .hero {
-        padding: 60px 0;
+        padding: 48px 0;
+      }
+      
+      .hero p {
+        font-size: 1.1rem;
       }
       
       .section-title {
@@ -444,32 +746,110 @@
       }
       
       .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .mobile-nav-overlay {
         display: block;
       }
       
-      .nav.active {
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: var(--charcoal);
-        padding: 20px;
-        gap: 16px;
+      .features, .how-it-works, .use-cases, .spheres, .cta {
+        padding: 48px 0;
       }
       
-      .features, .how-it-works, .use-cases, .spheres, .cta {
-        padding: 60px 0;
+      .features-grid, .use-cases-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .spheres-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      
+      .sphere-tag {
+        padding: 14px 16px;
+        font-size: 0.95rem;
       }
       
       .cta h2 {
         font-size: 1.75rem;
       }
+      
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+      
+      .hero-buttons .cta-btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+      }
+      
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+      
+      .cookie-content {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      .cookie-buttons {
+        width: 100%;
+        justify-content: center;
+      }
+      
+      .back-to-top {
+        bottom: 90px;
+        right: 16px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      
+      .spheres-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <h3>🍪 We Value Your Privacy</h3>
+        <p>We use cookies to enhance your browsing experience, serve personalized ads, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read our <a href="privacy.html">Privacy Policy</a> for more information.</p>
+      </div>
+      <div class="cookie-buttons">
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Accept All</button>
+        <button class="cookie-btn cookie-btn-decline" onclick="declineCookies()">Essential Only</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close menu">✕</button>
+    <nav class="mobile-nav">
+      <a href="features.html" onclick="closeMobileNav()">Features</a>
+      <a href="spheres.html" onclick="closeMobileNav()">Spheres</a>
+      <a href="guides/" onclick="closeMobileNav()">Guides</a>
+      <a href="blog/" onclick="closeMobileNav()">Blog</a>
+      <a href="about.html" onclick="closeMobileNav()">About</a>
+      <a href="https://sphere.chatspheres.com" class="cta-btn" onclick="closeMobileNav()">Launch App →</a>
+    </nav>
+  </div>
+
   <!-- Header -->
   <header class="header">
     <div class="container header-inner">
@@ -483,13 +863,14 @@
         ChatSpheres
       </a>
       
-      <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+      <button class="mobile-menu-btn" onclick="openMobileNav()" aria-label="Open menu">☰</button>
       
-      <nav class="nav" id="nav">
+      <nav class="nav">
+        <a href="features.html">Features</a>
+        <a href="spheres.html">Spheres</a>
+        <a href="guides/">Guides</a>
+        <a href="blog/">Blog</a>
         <a href="about.html">About</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="contact.html">Contact</a>
         <a href="https://sphere.chatspheres.com" class="cta-btn">Launch App →</a>
       </nav>
     </div>
@@ -502,8 +883,32 @@
       <p class="tagline">Two seats. One topic. Infinite insight.</p>
       <p>ChatSpheres connects you with real people who want to discuss the same things you do. Browse topic-driven spheres, join video rooms, and have meaningful 1-on-1 conversations.</p>
       <div class="hero-buttons">
-        <a href="https://sphere.chatspheres.com/matchmaking.html" class="cta-btn">🎯 Find Your Match</a>
-        <a href="https://sphere.chatspheres.com/explore.html" class="cta-btn btn-secondary">Explore Spheres</a>
+        <a href="https://sphere.chatspheres.com/signup.html" class="cta-btn">🎯 Start Talking Free</a>
+        <a href="spheres.html" class="cta-btn btn-secondary">Browse Spheres</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Trust Stats -->
+  <section style="padding: 40px 20px; background: var(--charcoal); color: var(--light-rose);">
+    <div class="container" style="max-width: 900px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 32px; text-align: center;">
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">30+</div>
+          <div style="opacity: 0.85; font-size: 0.95rem;">Topic Spheres</div>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">1-on-1</div>
+          <div style="opacity: 0.85; font-size: 0.95rem;">Video Chats</div>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">Free</div>
+          <div style="opacity: 0.85; font-size: 0.95rem;">To Get Started</div>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">100%</div>
+          <div style="opacity: 0.85; font-size: 0.95rem;">Real Conversations</div>
+        </div>
       </div>
     </div>
   </section>
@@ -576,14 +981,14 @@
     <div class="container">
       <h2 class="section-title">Popular Spheres</h2>
       <div class="spheres-grid">
-        <a href="https://sphere.chatspheres.com/forum?slug=faith" class="sphere-tag">🙏 Faith</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=financial-wisdom" class="sphere-tag">💰 Financial Wisdom</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=mental-health" class="sphere-tag">🧠 Mental Health</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=career" class="sphere-tag">💼 Career</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=relationships" class="sphere-tag">❤️ Relationships</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=technology" class="sphere-tag">💻 Technology</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=philosophy" class="sphere-tag">🤔 Philosophy</a>
-        <a href="https://sphere.chatspheres.com/forum?slug=creativity" class="sphere-tag">🎨 Creativity</a>
+        <a href="spheres.html#faith" class="sphere-tag">🙏 Faith</a>
+        <a href="spheres.html#financial" class="sphere-tag">💰 Financial Wisdom</a>
+        <a href="spheres.html#mental-health" class="sphere-tag">🧠 Mental Health</a>
+        <a href="spheres.html#career" class="sphere-tag">💼 Career</a>
+        <a href="spheres.html#relationships" class="sphere-tag">❤️ Relationships</a>
+        <a href="spheres.html#technology" class="sphere-tag">💻 Technology</a>
+        <a href="spheres.html#philosophy" class="sphere-tag">🤔 Philosophy</a>
+        <a href="spheres.html#creativity" class="sphere-tag">🎨 Creativity</a>
       </div>
     </div>
   </section>
@@ -621,6 +1026,30 @@
     </div>
   </section>
   
+  <!-- Testimonials Section -->
+  <section class="testimonials" style="padding: 80px 20px; background: var(--light-rose);">
+    <div class="container" style="max-width: 1000px;">
+      <h2 class="section-title">What People Are Saying</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 40px;">
+        <div style="background: white; border-radius: 20px; padding: 28px; box-shadow: 0 4px 16px rgba(34,34,59,0.08);">
+          <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">"Finally, a platform that gets it. I joined the mental health sphere and had a real conversation about anxiety with someone who understood. It felt like talking to a friend, not a stranger."</p>
+          <p style="font-weight: 700; color: var(--main-red);">— Sarah M.</p>
+          <p style="font-size: 0.9rem; opacity: 0.7;">Mental Health Sphere</p>
+        </div>
+        <div style="background: white; border-radius: 20px; padding: 28px; box-shadow: 0 4px 16px rgba(34,34,59,0.08);">
+          <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">"I've been looking for meaningful faith discussions online for years. ChatSpheres lets me have real face-to-face conversations about spirituality with people from all over the world."</p>
+          <p style="font-weight: 700; color: var(--main-red);">— David K.</p>
+          <p style="font-size: 0.9rem; opacity: 0.7;">Faith Sphere</p>
+        </div>
+        <div style="background: white; border-radius: 20px; padding: 28px; box-shadow: 0 4px 16px rgba(34,34,59,0.08);">
+          <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">"As a career coach, I love being able to connect with people seeking guidance. The video format makes it so much more personal than forums or chat apps."</p>
+          <p style="font-weight: 700; color: var(--main-red);">— Michelle T.</p>
+          <p style="font-size: 0.9rem; opacity: 0.7;">Career Sphere Creator</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
   <!-- CTA Section -->
   <section class="cta">
     <div class="container">
@@ -636,24 +1065,35 @@
       <div class="footer-grid">
         <div class="footer-section">
           <h4>ChatSpheres</h4>
-          <p style="opacity: 0.8; font-size: 0.9rem;">Talk with purpose. Connect with heart. Topic-driven spheres for meaningful video conversations.</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.7;">Talk with purpose. Connect with heart. Topic-driven spheres for meaningful video conversations.</p>
         </div>
         <div class="footer-section">
           <h4>Platform</h4>
           <ul>
-            <li><a href="https://sphere.chatspheres.com/explore.html">Explore Spheres</a></li>
-            <li><a href="https://sphere.chatspheres.com/matchmaking.html">Find a Match</a></li>
-            <li><a href="https://sphere.chatspheres.com/live.html">Live Rooms</a></li>
-            <li><a href="https://sphere.chatspheres.com/pricing.html">Pricing</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="spheres.html">Topic Spheres</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="creators.html">For Creators</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="guides/">Guides</a></li>
+            <li><a href="blog/">Blog</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="safety.html">Safety Center</a></li>
           </ul>
         </div>
         <div class="footer-section">
           <h4>Company</h4>
           <ul>
             <li><a href="about.html">About Us</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="press.html">Press</a></li>
             <li><a href="contact.html">Contact</a></li>
-            <li><a href="https://sphere.chatspheres.com/creators.html">For Creators</a></li>
-            <li><a href="https://sphere.chatspheres.com/affiliate.html">Affiliate Program</a></li>
           </ul>
         </div>
         <div class="footer-section">
@@ -661,20 +1101,91 @@
           <ul>
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms of Service</a></li>
-            <li><a href="https://sphere.chatspheres.com/community-guidelines.html">Community Guidelines</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="community-guidelines.html">Community Guidelines</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+            <li><a href="advertising.html">Advertising Disclosure</a></li>
+            <li><a href="copyright.html">Copyright / DMCA</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2025 ChatSpheres. All rights reserved.</p>
+        <p>© 2025 ChatSpheres. All rights reserved. | <a href="advertising.html" style="color: var(--rose);">Advertising Disclosure</a></p>
       </div>
     </div>
   </footer>
   
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
   <script>
-    function toggleMenu() {
-      document.getElementById('nav').classList.toggle('active');
+    // Mobile Navigation
+    function openMobileNav() {
+      document.getElementById('mobileNav').classList.add('active');
+      document.body.style.overflow = 'hidden';
     }
+    
+    function closeMobileNav() {
+      document.getElementById('mobileNav').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    
+    // Close mobile nav on escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeMobileNav();
+      }
+    });
+    
+    // Back to Top Button
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+      if (window.pageYOffset > 400) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    
+    // Cookie Consent
+    function checkCookieConsent() {
+      const consent = localStorage.getItem('cookieConsent');
+      if (!consent) {
+        document.getElementById('cookieBanner').classList.add('show');
+      }
+    }
+    
+    function acceptCookies() {
+      localStorage.setItem('cookieConsent', 'accepted');
+      document.getElementById('cookieBanner').classList.remove('show');
+      // Enable Google AdSense personalization
+      if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+          'ad_storage': 'granted',
+          'analytics_storage': 'granted'
+        });
+      }
+    }
+    
+    function declineCookies() {
+      localStorage.setItem('cookieConsent', 'declined');
+      document.getElementById('cookieBanner').classList.remove('show');
+      // Disable personalization but keep essential cookies
+      if (typeof gtag === 'function') {
+        gtag('consent', 'update', {
+          'ad_storage': 'denied',
+          'analytics_storage': 'denied'
+        });
+      }
+    }
+    
+    // Check consent on page load
+    document.addEventListener('DOMContentLoaded', checkCookieConsent);
   </script>
 </body>
 </html>

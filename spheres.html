@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic Spheres - Browse All Conversation Topics | ChatSpheres</title>
+  <meta name="description" content="Explore all ChatSpheres topic spheres: faith, mental health, career, relationships, technology, philosophy, and more. Find your conversation community.">
+  
+  <link rel="canonical" href="https://chatspheres.com/spheres.html">
+  
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <meta property="og:title" content="Topic Spheres - Browse All Conversation Topics | ChatSpheres">
+  <meta property="og:description" content="Explore all topic spheres: faith, mental health, career, relationships, and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/spheres.html">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3ETopic Spheres%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFE7DD;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    
+    a { color: var(--main-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
+    
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    
+    .header { background: var(--charcoal); padding: 16px 0; }
+    
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover { text-decoration: none; }
+    .logo svg { width: 40px; height: 40px; }
+    
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+    }
+    
+    .back-link:hover { color: var(--gold); background: rgba(255,255,255,0.1); text-decoration: none; }
+    
+    .hero {
+      background: linear-gradient(135deg, var(--light-rose) 0%, var(--rose) 100%);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    
+    .hero h1 { font-size: 2.75rem; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9; }
+    
+    .section { padding: 80px 20px; }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 48px;
+    }
+    
+    .spheres-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 24px;
+    }
+    
+    .sphere-card {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 32px;
+      border: 3px solid var(--rose);
+      transition: all 0.2s;
+    }
+    
+    .sphere-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(34, 34, 59, 0.15);
+    }
+    
+    .sphere-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    
+    .sphere-icon { font-size: 2.5rem; }
+    .sphere-header h3 { font-size: 1.35rem; color: var(--charcoal); }
+    
+    .sphere-card p {
+      opacity: 0.85;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    
+    .sphere-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    
+    .topic-tag {
+      background: var(--bg-main);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    
+    .sphere-link {
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--gold);
+      color: var(--charcoal);
+      border-radius: 999px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    
+    .sphere-link:hover {
+      background: var(--main-red);
+      color: white;
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+    
+    .cta {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    
+    .cta h2 { font-size: 2rem; margin-bottom: 16px; }
+    .cta p { font-size: 1.1rem; margin-bottom: 32px; opacity: 0.9; }
+    
+    .cta-btn {
+      display: inline-block;
+      padding: 16px 32px;
+      border-radius: 999px;
+      font-weight: 700;
+      background: var(--gold);
+      color: var(--charcoal);
+      font-size: 1.1rem;
+      transition: all 0.2s;
+    }
+    
+    .cta-btn:hover { background: var(--main-red); color: white; transform: translateY(-2px); text-decoration: none; }
+    
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 40px 20px;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .footer-links a { color: var(--rose); padding: 8px; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer p { opacity: 0.7; font-size: 0.9rem; }
+    
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { background: var(--main-red); transform: translateY(-4px); }
+    
+    @media (max-width: 768px) {
+      body { font-size: 17px; }
+      .hero, .section, .cta { padding: 48px 20px; }
+      .hero h1 { font-size: 2rem; }
+      .spheres-grid { grid-template-columns: 1fr; }
+      .footer-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      <a href="/" class="back-link">← Back to Home</a>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <h1>🌐 Topic Spheres</h1>
+    <p>Explore our curated conversation communities. Each sphere brings together people who want to discuss the same topics.</p>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Find Your Community</h2>
+      
+      <div class="spheres-grid">
+        <div class="sphere-card" id="faith">
+          <div class="sphere-header">
+            <span class="sphere-icon">🙏</span>
+            <h3>Faith & Spirituality</h3>
+          </div>
+          <p>Explore questions of belief, purpose, and spiritual practice. Connect with others on their faith journey, regardless of background.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Religion</span>
+            <span class="topic-tag">Meditation</span>
+            <span class="topic-tag">Purpose</span>
+            <span class="topic-tag">Prayer</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="mental-health">
+          <div class="sphere-header">
+            <span class="sphere-icon">🧠</span>
+            <h3>Mental Health & Wellness</h3>
+          </div>
+          <p>Share experiences, coping strategies, and support. A judgment-free space to discuss mental health openly.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Anxiety</span>
+            <span class="topic-tag">Self-care</span>
+            <span class="topic-tag">Therapy</span>
+            <span class="topic-tag">Mindfulness</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="financial">
+          <div class="sphere-header">
+            <span class="sphere-icon">💰</span>
+            <h3>Financial Wisdom</h3>
+          </div>
+          <p>Discuss money management, investing basics, budgeting, and building financial literacy together.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Budgeting</span>
+            <span class="topic-tag">Investing</span>
+            <span class="topic-tag">Saving</span>
+            <span class="topic-tag">Debt</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="career">
+          <div class="sphere-header">
+            <span class="sphere-icon">💼</span>
+            <h3>Career & Professional</h3>
+          </div>
+          <p>Navigate your career path with advice from professionals. Job hunting, promotions, industry insights, and work-life balance.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Job Search</span>
+            <span class="topic-tag">Leadership</span>
+            <span class="topic-tag">Networking</span>
+            <span class="topic-tag">Skills</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="relationships">
+          <div class="sphere-header">
+            <span class="sphere-icon">❤️</span>
+            <h3>Relationships</h3>
+          </div>
+          <p>Dating advice, friendship dynamics, family relationships—discuss the connections that shape our lives.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Dating</span>
+            <span class="topic-tag">Marriage</span>
+            <span class="topic-tag">Family</span>
+            <span class="topic-tag">Friendship</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="technology">
+          <div class="sphere-header">
+            <span class="sphere-icon">💻</span>
+            <h3>Technology</h3>
+          </div>
+          <p>From coding to AI, gadgets to digital privacy—discuss tech trends and share knowledge with fellow enthusiasts.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Coding</span>
+            <span class="topic-tag">AI</span>
+            <span class="topic-tag">Startups</span>
+            <span class="topic-tag">Gadgets</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="philosophy">
+          <div class="sphere-header">
+            <span class="sphere-icon">🤔</span>
+            <h3>Philosophy</h3>
+          </div>
+          <p>Explore life's big questions. Ethics, meaning, consciousness, existence—for those who love to think deeply.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Ethics</span>
+            <span class="topic-tag">Meaning</span>
+            <span class="topic-tag">Logic</span>
+            <span class="topic-tag">Existence</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="creativity">
+          <div class="sphere-header">
+            <span class="sphere-icon">🎨</span>
+            <h3>Creativity & Arts</h3>
+          </div>
+          <p>For creators of all kinds—artists, writers, musicians, designers. Share your work, get feedback, find inspiration.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Art</span>
+            <span class="topic-tag">Writing</span>
+            <span class="topic-tag">Music</span>
+            <span class="topic-tag">Design</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="fitness">
+          <div class="sphere-header">
+            <span class="sphere-icon">🏋️</span>
+            <h3>Health & Fitness</h3>
+          </div>
+          <p>Workout tips, nutrition advice, wellness journeys—connect with others committed to physical health.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Exercise</span>
+            <span class="topic-tag">Nutrition</span>
+            <span class="topic-tag">Weight Loss</span>
+            <span class="topic-tag">Sports</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+        
+        <div class="sphere-card" id="culture">
+          <div class="sphere-header">
+            <span class="sphere-icon">🌍</span>
+            <h3>Culture & Travel</h3>
+          </div>
+          <p>Share cultural experiences, travel stories, language practice. Meet people from around the world.</p>
+          <div class="sphere-topics">
+            <span class="topic-tag">Travel</span>
+            <span class="topic-tag">Languages</span>
+            <span class="topic-tag">Culture</span>
+            <span class="topic-tag">Food</span>
+          </div>
+          <a href="https://sphere.chatspheres.com/signup.html" class="sphere-link">Join & Explore →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="cta">
+    <h2>Don't See Your Topic?</h2>
+    <p>New spheres are added based on community interest. Let us know what you want to discuss!</p>
+    <a href="contact.html" class="cta-btn">Suggest a Sphere →</a>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="spheres.html">Spheres</a>
+      <a href="features.html">Features</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 ChatSpheres. All rights reserved.</p>
+  </footer>
+  
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', function() {
+      backToTopBtn.classList.toggle('visible', window.pageYOffset > 400);
+    });
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

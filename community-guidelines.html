@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Guidelines - Rules for Respectful Conversations | ChatSpheres</title>
+  <meta name="description" content="ChatSpheres community guidelines: our rules for respectful, safe, and meaningful conversations. Learn what's expected and what's not allowed.">
+  
+  <link rel="canonical" href="https://chatspheres.com/community-guidelines.html">
+  
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <meta property="og:title" content="Community Guidelines | ChatSpheres">
+  <meta property="og:description" content="Our rules for respectful, safe, and meaningful conversations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/community-guidelines.html">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect fill='%23FFE7DD' width='1200' height='630'/%3E%3Ctext x='600' y='350' text-anchor='middle' font-family='Arial' font-size='48' font-weight='bold' fill='%2322223B'%3ECommunity Guidelines%3C/text%3E%3C/svg%3E">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFE7DD;
+      --green: #22c55e;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    
+    a { color: var(--main-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus, button:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
+    
+    .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+    
+    .header { background: var(--charcoal); padding: 16px 0; }
+    
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover { text-decoration: none; }
+    .logo svg { width: 40px; height: 40px; }
+    
+    .back-link {
+      color: var(--light-rose);
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 8px;
+    }
+    
+    .back-link:hover { color: var(--gold); background: rgba(255,255,255,0.1); text-decoration: none; }
+    
+    .hero {
+      background: linear-gradient(135deg, var(--light-rose) 0%, var(--rose) 100%);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    
+    .hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 12px; }
+    .hero p { font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+    
+    .content { padding: 60px 20px; }
+    
+    .intro-box {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 32px;
+      border: 3px solid var(--rose);
+      margin-bottom: 48px;
+      text-align: center;
+    }
+    
+    .intro-box p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+    
+    .guidelines-section {
+      margin-bottom: 48px;
+    }
+    
+    .guidelines-section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--rose);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .do-list, .dont-list {
+      list-style: none;
+    }
+    
+    .do-list li, .dont-list li {
+      background: var(--light-rose);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      border: 2px solid var(--rose);
+    }
+    
+    .do-list li { border-left: 4px solid var(--green); }
+    .dont-list li { border-left: 4px solid var(--main-red); }
+    
+    .list-icon {
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    
+    .list-content strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+    
+    .list-content p {
+      margin: 0;
+      opacity: 0.85;
+      font-size: 0.95rem;
+    }
+    
+    .consequences-box {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border-radius: 24px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    
+    .consequences-box h2 {
+      color: var(--gold);
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+    }
+    
+    .consequences-box ul {
+      list-style: none;
+    }
+    
+    .consequences-box li {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    
+    .consequences-box li:last-child { border-bottom: none; }
+    
+    .report-section {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 32px;
+      margin-top: 48px;
+      text-align: center;
+    }
+    
+    .report-section h2 { margin-bottom: 16px; color: var(--main-red); }
+    .report-section p { margin-bottom: 20px; }
+    
+    .report-btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: var(--main-red);
+      color: white;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    
+    .report-btn:hover { background: var(--charcoal); transform: translateY(-2px); text-decoration: none; }
+    
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .footer-links a { color: var(--rose); padding: 8px; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer p { opacity: 0.7; font-size: 0.9rem; }
+    
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(34, 34, 59, 0.3);
+      z-index: 50;
+    }
+    
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { background: var(--main-red); transform: translateY(-4px); }
+    
+    @media (max-width: 768px) {
+      body { font-size: 17px; }
+      .hero { padding: 48px 20px; }
+      .hero h1 { font-size: 1.75rem; }
+      .content { padding: 40px 20px; }
+      .footer-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      <a href="/" class="back-link">← Back to Home</a>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <h1>📋 Community Guidelines</h1>
+    <p>Our shared standards for respectful, meaningful conversations.</p>
+  </section>
+  
+  <section class="content">
+    <div class="container">
+      <div class="intro-box">
+        <p>ChatSpheres is built on the belief that real conversations with real people can be transformative. These guidelines help us maintain a safe, welcoming space where meaningful connections happen. By using ChatSpheres, you agree to follow these standards.</p>
+      </div>
+      
+      <div class="guidelines-section">
+        <h2>✅ What We Encourage</h2>
+        <ul class="do-list">
+          <li>
+            <span class="list-icon">🤝</span>
+            <div class="list-content">
+              <strong>Be Respectful</strong>
+              <p>Treat every person with dignity, even when you disagree. Listen actively and respond thoughtfully.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">💬</span>
+            <div class="list-content">
+              <strong>Stay On Topic</strong>
+              <p>Each sphere has a focus. Keep conversations relevant to help everyone get value from the discussion.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">🌱</span>
+            <div class="list-content">
+              <strong>Be Open-Minded</strong>
+              <p>You'll meet people with different perspectives. Approach these differences with curiosity, not judgment.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">🎯</span>
+            <div class="list-content">
+              <strong>Be Authentic</strong>
+              <p>Share your genuine thoughts and experiences. Authenticity creates the best conversations.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">⭐</span>
+            <div class="list-content">
+              <strong>Give Constructive Feedback</strong>
+              <p>Rate your conversations honestly. Your feedback helps maintain community quality.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">🛡️</span>
+            <div class="list-content">
+              <strong>Report Concerns</strong>
+              <p>If something feels wrong, report it. You help keep the community safe for everyone.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="guidelines-section">
+        <h2>🚫 What's Not Allowed</h2>
+        <ul class="dont-list">
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Harassment & Bullying</strong>
+              <p>No personal attacks, threats, intimidation, or persistent unwanted contact. One "no" means no.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Hate Speech & Discrimination</strong>
+              <p>No content that attacks people based on race, ethnicity, religion, gender, sexual orientation, disability, or other protected characteristics.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Explicit Sexual Content</strong>
+              <p>ChatSpheres is not a dating or adult platform. No nudity, sexual solicitation, or sexually explicit discussions.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Illegal Activity</strong>
+              <p>No promotion of illegal activities, drug sales, weapons trafficking, or other unlawful behavior.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Spam & Self-Promotion</strong>
+              <p>No unsolicited advertising, excessive self-promotion, or repetitive off-topic content.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Impersonation & Deception</strong>
+              <p>Don't pretend to be someone you're not or misrepresent your credentials and expertise.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Recording Without Consent</strong>
+              <p>Never record or share conversations without explicit consent from all participants.</p>
+            </div>
+          </li>
+          <li>
+            <span class="list-icon">❌</span>
+            <div class="list-content">
+              <strong>Minors</strong>
+              <p>ChatSpheres is for adults 18 and older only. No minors are permitted on the platform.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="consequences-box">
+        <h2>⚖️ Enforcement & Consequences</h2>
+        <p style="margin-bottom: 20px; opacity: 0.9;">Violations are taken seriously. Depending on severity, consequences may include:</p>
+        <ul>
+          <li><span>⚠️</span> Warning for first-time minor violations</li>
+          <li><span>⏸️</span> Temporary suspension (24 hours to 30 days)</li>
+          <li><span>🔇</span> Feature restrictions (e.g., room creation disabled)</li>
+          <li><span>🚫</span> Permanent account ban for serious or repeated violations</li>
+          <li><span>👮</span> Report to law enforcement for illegal activity</li>
+        </ul>
+      </div>
+      
+      <div class="report-section">
+        <h2>🚨 See Something? Report It.</h2>
+        <p>Help us keep ChatSpheres safe. All reports are confidential and reviewed by our team.</p>
+        <a href="contact.html" class="report-btn">Report a Violation</a>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="features.html">Features</a>
+      <a href="community-guidelines.html">Guidelines</a>
+      <a href="safety.html">Safety</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 ChatSpheres. All rights reserved.</p>
+  </footer>
+  
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+  
+  <script>
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', function() {
+      backToTopBtn.classList.toggle('visible', window.pageYOffset > 400);
+    });
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

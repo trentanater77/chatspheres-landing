@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help & Support Center | ChatSpheres</title>
+  <meta name="description" content="Get help with ChatSpheres: troubleshooting, account issues, technical support, and answers to common problems.">
+  
+  <link rel="canonical" href="https://chatspheres.com/support.html">
+  
+  <meta name="google-adsense-account" content="ca-pub-8986841930339200">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8986841930339200" crossorigin="anonymous"></script>
+  
+  <meta property="og:title" content="Help & Support Center | ChatSpheres">
+  <meta property="og:description" content="Get help with ChatSpheres: troubleshooting and support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatspheres.com/support.html">
+  <meta property="og:site_name" content="ChatSpheres">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='24' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3Ccircle cx='40' cy='32' r='18' stroke='%23e63946' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  
+  <style>
+    :root {
+      --main-red: #e63946;
+      --light-rose: #FCE2E5;
+      --rose: #FFB6B9;
+      --gold: #FFD166;
+      --charcoal: #22223B;
+      --bg-main: #FFE7DD;
+      --blue: #3b82f6;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--bg-main);
+      color: var(--charcoal);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    
+    a { color: var(--main-red); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    
+    .header { background: var(--charcoal); padding: 16px 0; }
+    
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--light-rose);
+      font-weight: 800;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    
+    .logo:hover { text-decoration: none; }
+    .logo svg { width: 40px; height: 40px; }
+    
+    .back-link { color: var(--light-rose); font-weight: 600; padding: 12px 16px; border-radius: 8px; }
+    .back-link:hover { color: var(--gold); background: rgba(255,255,255,0.1); text-decoration: none; }
+    
+    .hero {
+      background: linear-gradient(135deg, var(--blue) 0%, #6366f1 100%);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+    
+    .hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; opacity: 0.95; max-width: 600px; margin: 0 auto; }
+    
+    .section { padding: 60px 20px; }
+    
+    .help-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    
+    .help-card {
+      background: var(--light-rose);
+      border-radius: 20px;
+      padding: 28px;
+      border: 3px solid var(--rose);
+      text-align: center;
+      transition: all 0.2s;
+    }
+    
+    .help-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(34,34,59,0.12); }
+    
+    .help-icon { font-size: 2.5rem; margin-bottom: 16px; }
+    .help-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .help-card p { opacity: 0.8; margin-bottom: 16px; font-size: 0.95rem; }
+    
+    .help-link {
+      display: inline-block;
+      padding: 10px 20px;
+      background: var(--gold);
+      color: var(--charcoal);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    
+    .help-link:hover { background: var(--main-red); color: white; text-decoration: none; }
+    
+    .troubleshoot-section {
+      background: var(--light-rose);
+      border-radius: 24px;
+      padding: 40px;
+      border: 3px solid var(--rose);
+    }
+    
+    .troubleshoot-section h2 { margin-bottom: 24px; font-size: 1.5rem; color: var(--main-red); }
+    
+    .issue-item {
+      background: var(--bg-main);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      border: 2px solid var(--rose);
+    }
+    
+    .issue-item:last-child { margin-bottom: 0; }
+    
+    .issue-item h4 { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+    .issue-item p { margin: 0; opacity: 0.85; line-height: 1.7; }
+    .issue-item ol, .issue-item ul { margin: 12px 0 0; padding-left: 24px; }
+    .issue-item li { margin-bottom: 6px; }
+    
+    .contact-box {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      margin-top: 48px;
+    }
+    
+    .contact-box h2 { color: var(--gold); margin-bottom: 16px; }
+    .contact-box p { opacity: 0.9; margin-bottom: 24px; }
+    
+    .contact-btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: var(--gold);
+      color: var(--charcoal);
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    
+    .contact-btn:hover { background: var(--main-red); color: white; text-decoration: none; }
+    
+    .footer {
+      background: var(--charcoal);
+      color: var(--light-rose);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    
+    .footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 20px; }
+    .footer-links a { color: var(--rose); padding: 8px; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer p { opacity: 0.7; font-size: 0.9rem; }
+    
+    @media (max-width: 768px) {
+      body { font-size: 17px; }
+      .hero h1 { font-size: 1.75rem; }
+      .help-grid { grid-template-columns: 1fr; }
+      .troubleshoot-section { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="40" cy="32" r="20" stroke="#FCE2E5" stroke-width="6"/>
+          <circle cx="24" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+          <circle cx="40" cy="32" r="18" stroke="#e63946" stroke-width="4" fill="none"/>
+        </svg>
+        ChatSpheres
+      </a>
+      <a href="/" class="back-link">← Back to Home</a>
+    </div>
+  </header>
+  
+  <section class="hero">
+    <h1>🆘 Help & Support</h1>
+    <p>We're here to help you get the most out of ChatSpheres.</p>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="help-grid">
+        <div class="help-card">
+          <div class="help-icon">❓</div>
+          <h3>FAQ</h3>
+          <p>Find answers to the most commonly asked questions.</p>
+          <a href="faq.html" class="help-link">View FAQ →</a>
+        </div>
+        <div class="help-card">
+          <div class="help-icon">📚</div>
+          <h3>Guides</h3>
+          <p>Learn how to use ChatSpheres effectively.</p>
+          <a href="guides/" class="help-link">Browse Guides →</a>
+        </div>
+        <div class="help-card">
+          <div class="help-icon">🛡️</div>
+          <h3>Safety Center</h3>
+          <p>Learn how we keep you safe online.</p>
+          <a href="safety.html" class="help-link">Visit Safety →</a>
+        </div>
+        <div class="help-card">
+          <div class="help-icon">📋</div>
+          <h3>Community Guidelines</h3>
+          <p>Understand our community standards.</p>
+          <a href="community-guidelines.html" class="help-link">Read Guidelines →</a>
+        </div>
+      </div>
+      
+      <div class="troubleshoot-section">
+        <h2>🔧 Common Issues & Solutions</h2>
+        
+        <div class="issue-item">
+          <h4>📷 Camera or Microphone Not Working</h4>
+          <p>If your camera or microphone isn't being detected:</p>
+          <ol>
+            <li>Check that your browser has permission to access camera/mic (look for the camera icon in your address bar)</li>
+            <li>Make sure no other application is using your camera (like Zoom or Skype)</li>
+            <li>Try refreshing the page</li>
+            <li>Try a different browser (Chrome or Firefox work best)</li>
+            <li>Check your computer's privacy settings to ensure browser access is allowed</li>
+          </ol>
+        </div>
+        
+        <div class="issue-item">
+          <h4>🔇 Audio Echo or Feedback</h4>
+          <p>To eliminate echo during calls:</p>
+          <ol>
+            <li>Use headphones (this is the #1 fix)</li>
+            <li>Lower your speaker volume</li>
+            <li>Move away from walls that might reflect sound</li>
+            <li>Mute your microphone when not speaking</li>
+          </ol>
+        </div>
+        
+        <div class="issue-item">
+          <h4>🐌 Video Quality Issues</h4>
+          <p>If your video is laggy or low quality:</p>
+          <ol>
+            <li>Check your internet connection speed (we recommend at least 5 Mbps)</li>
+            <li>Close other browser tabs and applications</li>
+            <li>Move closer to your WiFi router or use a wired connection</li>
+            <li>Lower video quality in settings if available</li>
+            <li>Pause any downloads or streaming on your network</li>
+          </ol>
+        </div>
+        
+        <div class="issue-item">
+          <h4>🔐 Can't Log In</h4>
+          <p>If you're having trouble accessing your account:</p>
+          <ol>
+            <li>Double-check your email address for typos</li>
+            <li>Try the "Forgot Password" option to reset your password</li>
+            <li>Clear your browser cache and cookies</li>
+            <li>Try logging in with a different browser</li>
+            <li>Check your spam folder for verification emails</li>
+          </ol>
+        </div>
+        
+        <div class="issue-item">
+          <h4>📧 Not Receiving Emails</h4>
+          <p>If ChatSpheres emails aren't arriving:</p>
+          <ol>
+            <li>Check your spam/junk folder</li>
+            <li>Add chatspheres.worldwide@mail.com to your contacts</li>
+            <li>Check if your email provider is blocking emails</li>
+            <li>Try using a different email address</li>
+          </ol>
+        </div>
+      </div>
+      
+      <div class="contact-box">
+        <h2>Still Need Help?</h2>
+        <p>Our support team is here to assist you. Response time is typically within 24-48 hours.</p>
+        <a href="contact.html" class="contact-btn">Contact Support →</a>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+    <p>© 2025 ChatSpheres. All rights reserved.</p>
+  </footer>
+</body>
+</html>
